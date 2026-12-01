@@ -1,0 +1,2071 @@
+{
+  "schema": "openai.presentation.layout/v5",
+  "unit": "px",
+  "slide": {
+    "id": "sl/jyx0ra1s",
+    "index": 3,
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Slide 6 master"
+    },
+    "masterLayoutId": "ly/atofqts7",
+    "backgroundColor": "rgba(49,19,108,1)",
+    "position": {
+      "left": 0,
+      "top": 0,
+      "width": 1536,
+      "height": 864
+    }
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "ly/07y1cjyt",
+      "name": "Slide 6 master",
+      "parentLayoutId": "ly/atofqts7",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "image",
+          "scope": "layout",
+          "id": "im/9kfihsji",
+          "editable": false,
+          "name": "Image 0",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 1536,
+            "height": 864
+          },
+          "contentType": "image/png",
+          "asset": {
+            "contentType": "image/png",
+            "byteLength": 826072
+          },
+          "fillImage": {
+            "contentType": "image/png",
+            "byteLength": 826072
+          }
+        },
+        {
+          "order": 2,
+          "kind": "shape",
+          "scope": "layout",
+          "id": "sh/j61gjups",
+          "editable": false,
+          "name": "Shape 0",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 1536,
+            "height": 864
+          },
+          "geometry": "rect",
+          "fillColor": "rgba(13,10,44,0.95)"
+        },
+        {
+          "order": 3,
+          "kind": "image",
+          "scope": "layout",
+          "id": "im/bmx0j21o",
+          "editable": false,
+          "name": "Image 1",
+          "position": {
+            "left": 1347.95,
+            "top": 813.6,
+            "width": 180.85,
+            "height": 43.2
+          },
+          "contentType": "image/png",
+          "asset": {
+            "contentType": "image/png",
+            "byteLength": 35712
+          },
+          "fillImage": {
+            "contentType": "image/png",
+            "byteLength": 35712
+          }
+        }
+      ]
+    },
+    {
+      "scope": "master",
+      "id": "ly/atofqts7",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/e9sj2tsv",
+      "editable": true,
+      "name": "Slide title",
+      "position": {
+        "left": 72,
+        "top": 36.48,
+        "width": 1392,
+        "height": 63.36
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Vaupés registra la mayor tasa de mortalidad",
+      "style": {
+        "fontSize": 45.33,
+        "typeface": "Montserrat",
+        "color": "#F2F0F4",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Vaupés registra la mayor tasa de mortalidad",
+          "style": {
+            "fontSize": 45.33,
+            "typeface": "Montserrat",
+            "color": "#F2F0F4",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Vaupés registra la mayor tasa de mortalidad",
+              "fontSize": 45.33,
+              "typeface": "Montserrat",
+              "color": "#F2F0F4",
+              "bold": true,
+              "alignment": "left",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/1cj2d8b6",
+      "editable": true,
+      "name": "Slide subtitle",
+      "position": {
+        "left": 74.88,
+        "top": 103.68,
+        "width": 1344,
+        "height": 36.48
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Departamentos con más muertes por suicidio en 2023 · tasas por 100.000 habitantes",
+      "style": {
+        "fontSize": 18.67,
+        "typeface": "Heebo Light",
+        "color": "#DCD7E5",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Departamentos con más muertes por suicidio en 2023 · tasas por 100.000 habitantes",
+          "style": {
+            "fontSize": 18.67,
+            "typeface": "Heebo Light",
+            "color": "#DCD7E5",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Departamentos con más muertes por suicidio en 2023 · tasas por 100.000 habitantes",
+              "fontSize": 18.67,
+              "typeface": "Heebo Light",
+              "color": "#DCD7E5",
+              "bold": false,
+              "alignment": "left",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/0ba143al",
+      "editable": true,
+      "name": "Department chart column label",
+      "position": {
+        "left": 76,
+        "top": 171,
+        "width": 260,
+        "height": 28
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Departamento",
+      "style": {
+        "fontSize": 17.33,
+        "typeface": "Montserrat",
+        "color": "#C3A7EE",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Departamento",
+          "style": {
+            "fontSize": 17.33,
+            "typeface": "Montserrat",
+            "color": "#C3A7EE",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Departamento",
+              "fontSize": 17.33,
+              "typeface": "Montserrat",
+              "color": "#C3A7EE",
+              "bold": true,
+              "alignment": "left",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/rm1k7yt4",
+      "editable": true,
+      "name": "Department chart measure label",
+      "position": {
+        "left": 365,
+        "top": 171,
+        "width": 800,
+        "height": 28
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Muertes por 100.000 habitantes",
+      "style": {
+        "fontSize": 17.33,
+        "typeface": "Montserrat",
+        "color": "#C3A7EE",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Muertes por 100.000 habitantes",
+          "style": {
+            "fontSize": 17.33,
+            "typeface": "Montserrat",
+            "color": "#C3A7EE",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Muertes por 100.000 habitantes",
+              "fontSize": 17.33,
+              "typeface": "Montserrat",
+              "color": "#C3A7EE",
+              "bold": true,
+              "alignment": "left",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/ql8jytsj",
+      "editable": true,
+      "name": "Department 1",
+      "position": {
+        "left": 76,
+        "top": 213,
+        "width": 260,
+        "height": 36
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Vaupés",
+      "style": {
+        "fontSize": 22.67,
+        "typeface": "Heebo",
+        "color": "#F2F0F4",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Vaupés",
+          "style": {
+            "fontSize": 22.67,
+            "typeface": "Heebo",
+            "color": "#F2F0F4",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Vaupés",
+              "fontSize": 22.67,
+              "typeface": "Heebo",
+              "color": "#F2F0F4",
+              "bold": true,
+              "alignment": "left",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/doj29oba",
+      "editable": true,
+      "name": "Department 1 bar track",
+      "position": {
+        "left": 365,
+        "top": 218,
+        "width": 800,
+        "height": 25
+      },
+      "geometry": "roundRect",
+      "fillColor": "#21183D",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/sna103ap",
+      "editable": true,
+      "name": "Department 1 rate bar",
+      "position": {
+        "left": 365,
+        "top": 218,
+        "width": 737.31,
+        "height": 25
+      },
+      "geometry": "roundRect",
+      "fillColor": "#C3A7EE",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/3ihk3et8",
+      "editable": true,
+      "name": "Department 1 rate",
+      "position": {
+        "left": 1186,
+        "top": 212,
+        "width": 250,
+        "height": 37
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "50,69",
+      "style": {
+        "fontSize": 21.33,
+        "typeface": "Montserrat",
+        "color": "#C3A7EE",
+        "bold": true,
+        "italic": false,
+        "alignment": "right",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "50,69",
+          "style": {
+            "fontSize": 21.33,
+            "typeface": "Montserrat",
+            "color": "#C3A7EE",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "50,69",
+              "fontSize": 21.33,
+              "typeface": "Montserrat",
+              "color": "#C3A7EE",
+              "bold": true,
+              "alignment": "right",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/ih8ju9sn",
+      "editable": true,
+      "name": "Department 1 separator",
+      "position": {
+        "left": 76,
+        "top": 260,
+        "width": 1360,
+        "height": 1
+      },
+      "geometry": "rect",
+      "fillColor": "#30264C",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/kbm987y5",
+      "editable": true,
+      "name": "Department 2",
+      "position": {
+        "left": 76,
+        "top": 278,
+        "width": 260,
+        "height": 36
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Amazonas",
+      "style": {
+        "fontSize": 22.67,
+        "typeface": "Heebo",
+        "color": "#F2F0F4",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Amazonas",
+          "style": {
+            "fontSize": 22.67,
+            "typeface": "Heebo",
+            "color": "#F2F0F4",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Amazonas",
+              "fontSize": 22.67,
+              "typeface": "Heebo",
+              "color": "#F2F0F4",
+              "bold": false,
+              "alignment": "left",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/5cva1cfq",
+      "editable": true,
+      "name": "Department 2 bar track",
+      "position": {
+        "left": 365,
+        "top": 283,
+        "width": 800,
+        "height": 25
+      },
+      "geometry": "roundRect",
+      "fillColor": "#21183D",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/i94r6xgz",
+      "editable": true,
+      "name": "Department 2 rate bar",
+      "position": {
+        "left": 365,
+        "top": 283,
+        "width": 193.02,
+        "height": 25
+      },
+      "geometry": "roundRect",
+      "fillColor": "#68409E",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/jadsz2xk",
+      "editable": true,
+      "name": "Department 2 rate",
+      "position": {
+        "left": 1186,
+        "top": 277,
+        "width": 250,
+        "height": 37
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "13,27",
+      "style": {
+        "fontSize": 21.33,
+        "typeface": "Montserrat",
+        "color": "#F2F0F4",
+        "bold": true,
+        "italic": false,
+        "alignment": "right",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "13,27",
+          "style": {
+            "fontSize": 21.33,
+            "typeface": "Montserrat",
+            "color": "#F2F0F4",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "13,27",
+              "fontSize": 21.33,
+              "typeface": "Montserrat",
+              "color": "#F2F0F4",
+              "bold": true,
+              "alignment": "right",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/w72947yt",
+      "editable": true,
+      "name": "Department 2 separator",
+      "position": {
+        "left": 76,
+        "top": 325,
+        "width": 1360,
+        "height": 1
+      },
+      "geometry": "rect",
+      "fillColor": "#30264C",
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/x8vaxsfe",
+      "editable": true,
+      "name": "Department 3",
+      "position": {
+        "left": 76,
+        "top": 343,
+        "width": 260,
+        "height": 36
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Caldas",
+      "style": {
+        "fontSize": 22.67,
+        "typeface": "Heebo",
+        "color": "#F2F0F4",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Caldas",
+          "style": {
+            "fontSize": 22.67,
+            "typeface": "Heebo",
+            "color": "#F2F0F4",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Caldas",
+              "fontSize": 22.67,
+              "typeface": "Heebo",
+              "color": "#F2F0F4",
+              "bold": false,
+              "alignment": "left",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/a5kr2xg3",
+      "editable": true,
+      "name": "Department 3 bar track",
+      "position": {
+        "left": 365,
+        "top": 348,
+        "width": 800,
+        "height": 25
+      },
+      "geometry": "roundRect",
+      "fillColor": "#21183D",
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/v6tsv2xo",
+      "editable": true,
+      "name": "Department 3 rate bar",
+      "position": {
+        "left": 365,
+        "top": 348,
+        "width": 153.16,
+        "height": 25
+      },
+      "geometry": "roundRect",
+      "fillColor": "#68409E",
+      "lineWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/g36tgryd",
+      "editable": true,
+      "name": "Department 3 rate",
+      "position": {
+        "left": 1186,
+        "top": 342,
+        "width": 250,
+        "height": 37
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "10,53",
+      "style": {
+        "fontSize": 21.33,
+        "typeface": "Montserrat",
+        "color": "#F2F0F4",
+        "bold": true,
+        "italic": false,
+        "alignment": "right",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "10,53",
+          "style": {
+            "fontSize": 21.33,
+            "typeface": "Montserrat",
+            "color": "#F2F0F4",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "10,53",
+              "fontSize": 21.33,
+              "typeface": "Montserrat",
+              "color": "#F2F0F4",
+              "bold": true,
+              "alignment": "right",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/h4fa9wfy",
+      "editable": true,
+      "name": "Department 3 separator",
+      "position": {
+        "left": 76,
+        "top": 390,
+        "width": 1360,
+        "height": 1
+      },
+      "geometry": "rect",
+      "fillColor": "#30264C",
+      "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/p0batw72",
+      "editable": true,
+      "name": "Department 4",
+      "position": {
+        "left": 76,
+        "top": 408,
+        "width": 260,
+        "height": 36
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Caquetá",
+      "style": {
+        "fontSize": 22.67,
+        "typeface": "Heebo",
+        "color": "#F2F0F4",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Caquetá",
+          "style": {
+            "fontSize": 22.67,
+            "typeface": "Heebo",
+            "color": "#F2F0F4",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Caquetá",
+              "fontSize": 22.67,
+              "typeface": "Heebo",
+              "color": "#F2F0F4",
+              "bold": false,
+              "alignment": "left",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/oz29krqh",
+      "editable": true,
+      "name": "Department 4 bar track",
+      "position": {
+        "left": 365,
+        "top": 413,
+        "width": 800,
+        "height": 25
+      },
+      "geometry": "roundRect",
+      "fillColor": "#21183D",
+      "lineWidth": 0
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/3ytsrmpw",
+      "editable": true,
+      "name": "Department 4 rate bar",
+      "position": {
+        "left": 365,
+        "top": 413,
+        "width": 146.76,
+        "height": 25
+      },
+      "geometry": "roundRect",
+      "fillColor": "#68409E",
+      "lineWidth": 0
+    },
+    {
+      "order": 23,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/2xkrih8b",
+      "editable": true,
+      "name": "Department 4 rate",
+      "position": {
+        "left": 1186,
+        "top": 407,
+        "width": 250,
+        "height": 37
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "10,09",
+      "style": {
+        "fontSize": 21.33,
+        "typeface": "Montserrat",
+        "color": "#F2F0F4",
+        "bold": true,
+        "italic": false,
+        "alignment": "right",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "10,09",
+          "style": {
+            "fontSize": 21.33,
+            "typeface": "Montserrat",
+            "color": "#F2F0F4",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "10,09",
+              "fontSize": 21.33,
+              "typeface": "Montserrat",
+              "color": "#F2F0F4",
+              "bold": true,
+              "alignment": "right",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/1wbapc7q",
+      "editable": true,
+      "name": "Department 4 separator",
+      "position": {
+        "left": 76,
+        "top": 455,
+        "width": 1360,
+        "height": 1
+      },
+      "geometry": "rect",
+      "fillColor": "#30264C",
+      "lineWidth": 0
+    },
+    {
+      "order": 25,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/gv29g7q5",
+      "editable": true,
+      "name": "Department 5",
+      "position": {
+        "left": 76,
+        "top": 473,
+        "width": 260,
+        "height": 36
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Arauca",
+      "style": {
+        "fontSize": 22.67,
+        "typeface": "Heebo",
+        "color": "#F2F0F4",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Arauca",
+          "style": {
+            "fontSize": 22.67,
+            "typeface": "Heebo",
+            "color": "#F2F0F4",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Arauca",
+              "fontSize": 22.67,
+              "typeface": "Heebo",
+              "color": "#F2F0F4",
+              "bold": false,
+              "alignment": "left",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/fu9sn2p0",
+      "editable": true,
+      "name": "Department 5 bar track",
+      "position": {
+        "left": 365,
+        "top": 478,
+        "width": 800,
+        "height": 25
+      },
+      "geometry": "roundRect",
+      "fillColor": "#21183D",
+      "lineWidth": 0
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/et0reh8f",
+      "editable": true,
+      "name": "Department 5 rate bar",
+      "position": {
+        "left": 365,
+        "top": 478,
+        "width": 136.44,
+        "height": 25
+      },
+      "geometry": "roundRect",
+      "fillColor": "#68409E",
+      "lineWidth": 0
+    },
+    {
+      "order": 28,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/tsrqlc7u",
+      "editable": true,
+      "name": "Department 5 rate",
+      "position": {
+        "left": 1186,
+        "top": 472,
+        "width": 250,
+        "height": 37
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "9,38",
+      "style": {
+        "fontSize": 21.33,
+        "typeface": "Montserrat",
+        "color": "#F2F0F4",
+        "bold": true,
+        "italic": false,
+        "alignment": "right",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "9,38",
+          "style": {
+            "fontSize": 21.33,
+            "typeface": "Montserrat",
+            "color": "#F2F0F4",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "9,38",
+              "fontSize": 21.33,
+              "typeface": "Montserrat",
+              "color": "#F2F0F4",
+              "bold": true,
+              "alignment": "right",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/sri9s7q9",
+      "editable": true,
+      "name": "Department 5 separator",
+      "position": {
+        "left": 76,
+        "top": 520,
+        "width": 1360,
+        "height": 1
+      },
+      "geometry": "rect",
+      "fillColor": "#30264C",
+      "lineWidth": 0
+    },
+    {
+      "order": 30,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/ilwf69kv",
+      "editable": true,
+      "name": "Department 6",
+      "position": {
+        "left": 76,
+        "top": 538,
+        "width": 260,
+        "height": 36
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Tolima",
+      "style": {
+        "fontSize": 22.67,
+        "typeface": "Heebo",
+        "color": "#F2F0F4",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Tolima",
+          "style": {
+            "fontSize": 22.67,
+            "typeface": "Heebo",
+            "color": "#F2F0F4",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Tolima",
+              "fontSize": 22.67,
+              "typeface": "Heebo",
+              "color": "#F2F0F4",
+              "bold": false,
+              "alignment": "left",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/jm5gze1g",
+      "editable": true,
+      "name": "Department 6 bar track",
+      "position": {
+        "left": 365,
+        "top": 543,
+        "width": 800,
+        "height": 25
+      },
+      "geometry": "roundRect",
+      "fillColor": "#21183D",
+      "lineWidth": 0
+    },
+    {
+      "order": 32,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/knex8j21",
+      "editable": true,
+      "name": "Department 6 rate bar",
+      "position": {
+        "left": 365,
+        "top": 543,
+        "width": 123.05,
+        "height": 25
+      },
+      "geometry": "roundRect",
+      "fillColor": "#68409E",
+      "lineWidth": 0
+    },
+    {
+      "order": 33,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/5ony1oj6",
+      "editable": true,
+      "name": "Department 6 rate",
+      "position": {
+        "left": 1186,
+        "top": 537,
+        "width": 250,
+        "height": 37
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "8,46",
+      "style": {
+        "fontSize": 21.33,
+        "typeface": "Montserrat",
+        "color": "#F2F0F4",
+        "bold": true,
+        "italic": false,
+        "alignment": "right",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "8,46",
+          "style": {
+            "fontSize": 21.33,
+            "typeface": "Montserrat",
+            "color": "#F2F0F4",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "8,46",
+              "fontSize": 21.33,
+              "typeface": "Montserrat",
+              "color": "#F2F0F4",
+              "bold": true,
+              "alignment": "right",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/axcf29kj",
+      "editable": true,
+      "name": "Department 6 separator",
+      "position": {
+        "left": 76,
+        "top": 585,
+        "width": 1360,
+        "height": 1
+      },
+      "geometry": "rect",
+      "fillColor": "#30264C",
+      "lineWidth": 0
+    },
+    {
+      "order": 35,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/vy5gbe14",
+      "editable": true,
+      "name": "Department 7",
+      "position": {
+        "left": 76,
+        "top": 603,
+        "width": 260,
+        "height": 36
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Risaralda",
+      "style": {
+        "fontSize": 22.67,
+        "typeface": "Heebo",
+        "color": "#F2F0F4",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Risaralda",
+          "style": {
+            "fontSize": 22.67,
+            "typeface": "Heebo",
+            "color": "#F2F0F4",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Risaralda",
+              "fontSize": 22.67,
+              "typeface": "Heebo",
+              "color": "#F2F0F4",
+              "bold": false,
+              "alignment": "left",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 36,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/wzex4z2p",
+      "editable": true,
+      "name": "Department 7 bar track",
+      "position": {
+        "left": 365,
+        "top": 608,
+        "width": 800,
+        "height": 25
+      },
+      "geometry": "roundRect",
+      "fillColor": "#21183D",
+      "lineWidth": 0
+    },
+    {
+      "order": 37,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/xknyx4ja",
+      "editable": true,
+      "name": "Department 7 rate bar",
+      "position": {
+        "left": 365,
+        "top": 608,
+        "width": 121.6,
+        "height": 25
+      },
+      "geometry": "roundRect",
+      "fillColor": "#68409E",
+      "lineWidth": 0
+    },
+    {
+      "order": 38,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/mtcfypkn",
+      "editable": true,
+      "name": "Department 7 rate",
+      "position": {
+        "left": 1186,
+        "top": 602,
+        "width": 250,
+        "height": 37
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "8,36",
+      "style": {
+        "fontSize": 21.33,
+        "typeface": "Montserrat",
+        "color": "#F2F0F4",
+        "bold": true,
+        "italic": false,
+        "alignment": "right",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "8,36",
+          "style": {
+            "fontSize": 21.33,
+            "typeface": "Montserrat",
+            "color": "#F2F0F4",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "8,36",
+              "fontSize": 21.33,
+              "typeface": "Montserrat",
+              "color": "#F2F0F4",
+              "bold": true,
+              "alignment": "right",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 39,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/nulw7u18",
+      "editable": true,
+      "name": "Department 7 separator",
+      "position": {
+        "left": 76,
+        "top": 650,
+        "width": 1360,
+        "height": 1
+      },
+      "geometry": "rect",
+      "fillColor": "#30264C",
+      "lineWidth": 0
+    },
+    {
+      "order": 40,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/fm5c3q54",
+      "editable": true,
+      "name": "Department 8",
+      "position": {
+        "left": 76,
+        "top": 668,
+        "width": 260,
+        "height": 36
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Nariño",
+      "style": {
+        "fontSize": 22.67,
+        "typeface": "Heebo",
+        "color": "#F2F0F4",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Nariño",
+          "style": {
+            "fontSize": 22.67,
+            "typeface": "Heebo",
+            "color": "#F2F0F4",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Nariño",
+              "fontSize": 22.67,
+              "typeface": "Heebo",
+              "color": "#F2F0F4",
+              "bold": false,
+              "alignment": "left",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 41,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/elwba54j",
+      "editable": true,
+      "name": "Department 8 bar track",
+      "position": {
+        "left": 365,
+        "top": 673,
+        "width": 800,
+        "height": 25
+      },
+      "geometry": "roundRect",
+      "fillColor": "#21183D",
+      "lineWidth": 0
+    },
+    {
+      "order": 42,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/18nu50nu",
+      "editable": true,
+      "name": "Department 8 rate bar",
+      "position": {
+        "left": 365,
+        "top": 673,
+        "width": 119.85,
+        "height": 25
+      },
+      "geometry": "roundRect",
+      "fillColor": "#68409E",
+      "lineWidth": 0
+    },
+    {
+      "order": 43,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/0netcvm9",
+      "editable": true,
+      "name": "Department 8 rate",
+      "position": {
+        "left": 1186,
+        "top": 667,
+        "width": 250,
+        "height": 37
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "8,24",
+      "style": {
+        "fontSize": 21.33,
+        "typeface": "Montserrat",
+        "color": "#F2F0F4",
+        "bold": true,
+        "italic": false,
+        "alignment": "right",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "8,24",
+          "style": {
+            "fontSize": 21.33,
+            "typeface": "Montserrat",
+            "color": "#F2F0F4",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "8,24",
+              "fontSize": 21.33,
+              "typeface": "Montserrat",
+              "color": "#F2F0F4",
+              "bold": true,
+              "alignment": "right",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 44,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/rilczq5s",
+      "editable": true,
+      "name": "National benchmark line",
+      "position": {
+        "left": 451.13,
+        "top": 208,
+        "width": 2,
+        "height": 512
+      },
+      "geometry": "rect",
+      "fillColor": "#F1B85B",
+      "lineWidth": 0
+    },
+    {
+      "order": 45,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/qhcb6l47",
+      "editable": true,
+      "name": "National benchmark label background",
+      "position": {
+        "left": 369,
+        "top": 760,
+        "width": 255,
+        "height": 42
+      },
+      "geometry": "roundRect",
+      "fillColor": "#3B2B55",
+      "lineWidth": 0
+    },
+    {
+      "order": 46,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/dknu10ny",
+      "editable": true,
+      "name": "National benchmark key",
+      "position": {
+        "left": 383,
+        "top": 776,
+        "width": 22,
+        "height": 4
+      },
+      "geometry": "rect",
+      "fillColor": "#F1B85B",
+      "lineWidth": 0
+    },
+    {
+      "order": 47,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/sjut8vmd",
+      "editable": true,
+      "name": "National benchmark label",
+      "position": {
+        "left": 415,
+        "top": 764,
+        "width": 204,
+        "height": 31
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Tasa nacional: 5,99",
+      "style": {
+        "fontSize": 16,
+        "typeface": "Heebo",
+        "color": "#F2F0F4",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Tasa nacional: 5,99",
+          "style": {
+            "fontSize": 16,
+            "typeface": "Heebo",
+            "color": "#F2F0F4",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Tasa nacional: 5,99",
+              "fontSize": 16,
+              "typeface": "Heebo",
+              "color": "#F2F0F4",
+              "bold": true,
+              "alignment": "left",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 48,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/3elcv65w",
+      "editable": true,
+      "name": "Chart note",
+      "position": {
+        "left": 1176,
+        "top": 764,
+        "width": 260,
+        "height": 30
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Tasa por 100.000 habitantes · 2023",
+      "style": {
+        "fontSize": 14.67,
+        "typeface": "Heebo",
+        "color": "#DCD7E5",
+        "bold": false,
+        "italic": false,
+        "alignment": "right",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Tasa por 100.000 habitantes · 2023",
+          "style": {
+            "fontSize": 14.67,
+            "typeface": "Heebo",
+            "color": "#DCD7E5",
+            "bold": false,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Tasa por 100.000 habitantes · 2023",
+              "fontSize": 14.67,
+              "typeface": "Heebo",
+              "color": "#DCD7E5",
+              "bold": false,
+              "alignment": "right",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 49,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/idcb2lob",
+      "editable": true,
+      "name": "Footer bar",
+      "position": {
+        "left": 0,
+        "top": 837.12,
+        "width": 1536,
+        "height": 26.88
+      },
+      "geometry": "rect",
+      "fillColor": "#4A2C85",
+      "lineWidth": 0
+    },
+    {
+      "order": 50,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/8jq9c72t",
+      "editable": true,
+      "name": "Source footer",
+      "position": {
+        "left": 52.8,
+        "top": 840.96,
+        "width": 1363.2,
+        "height": 15.36
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "Fuente: EVV/SISPRO · Minsalud, ASIS 2024 · tasas departamentales de 2023",
+      "style": {
+        "fontSize": 10.67,
+        "typeface": "Heebo Light",
+        "color": "#DCD7E5",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Fuente: EVV/SISPRO · Minsalud, ASIS 2024 · tasas departamentales de 2023",
+          "style": {
+            "fontSize": 10.67,
+            "typeface": "Heebo Light",
+            "color": "#DCD7E5",
+            "bold": false,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Fuente: EVV/SISPRO · Minsalud, ASIS 2024 · tasas departamentales de 2023",
+              "fontSize": 10.67,
+              "typeface": "Heebo Light",
+              "color": "#DCD7E5",
+              "bold": false,
+              "alignment": "left",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 51,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/tkjq5c3e",
+      "editable": true,
+      "name": "Page number",
+      "position": {
+        "left": 1454.4,
+        "top": 837.12,
+        "width": 33.6,
+        "height": 19.2
+      },
+      "geometry": "rect",
+      "lineWidth": 0,
+      "text": "04",
+      "style": {
+        "fontSize": 12,
+        "typeface": "Montserrat",
+        "color": "#F2F0F4",
+        "bold": true,
+        "italic": false,
+        "alignment": "right",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "04",
+          "style": {
+            "fontSize": 12,
+            "typeface": "Montserrat",
+            "color": "#F2F0F4",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "04",
+              "fontSize": 12,
+              "typeface": "Montserrat",
+              "color": "#F2F0F4",
+              "bold": true,
+              "alignment": "right",
+              "insets": {
+                "top": 0,
+                "right": 0,
+                "bottom": 0,
+                "left": 0
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    }
+  ]
+}

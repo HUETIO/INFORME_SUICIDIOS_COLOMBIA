@@ -1,0 +1,4994 @@
+[
+  {
+    "id": "sl/y90nupkv",
+    "index": 0,
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Slide 6 master"
+    },
+    "elements": [
+      {
+        "id": "im/4fi1k7eh",
+        "name": "Picture 1",
+        "kind": "image",
+        "position": {
+          "left": 979.2,
+          "top": 0,
+          "width": 556.8,
+          "height": 864
+        }
+      },
+      {
+        "id": "sh/k3yl0zql",
+        "name": "Rectangle 2",
+        "kind": "shape",
+        "position": {
+          "left": 936,
+          "top": 0,
+          "width": 9.6,
+          "height": 864
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/7qp4be9c",
+        "name": "TextBox 3",
+        "kind": "textbox",
+        "text": "CONDUCTA SUICIDA",
+        "position": {
+          "left": 81.6,
+          "top": 105.6,
+          "width": 825.6,
+          "height": 52.8
+        },
+        "style": {
+          "fontSize": 22.67,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/65g3298r",
+        "name": "TextBox 4",
+        "kind": "textbox",
+        "text": "Una mirada integral\na Colombia",
+        "position": {
+          "left": 81.6,
+          "top": 168,
+          "width": 835.2,
+          "height": 201.6
+        },
+        "style": {
+          "fontSize": 61.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ts7md4r2",
+        "name": "TextBox 5",
+        "kind": "textbox",
+        "text": "Magnitud · diferencias · territorio · prevención",
+        "position": {
+          "left": 81.6,
+          "top": 403.2,
+          "width": 806.4,
+          "height": 48
+        },
+        "style": {
+          "fontSize": 26.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/sryl4zqx",
+        "name": "TextBox 6",
+        "kind": "textbox",
+        "text": "Informe de investigación documental",
+        "position": {
+          "left": 81.6,
+          "top": 715.2,
+          "width": 748.8,
+          "height": 30.72
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/fu94fe98",
+        "name": "TextBox 7",
+        "kind": "textbox",
+        "text": "Diego Alejandro Sepúlveda Huetio",
+        "position": {
+          "left": 81.6,
+          "top": 750.72,
+          "width": 748.8,
+          "height": 30.72
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/utg3698n",
+        "name": "Rectangle 8",
+        "kind": "shape",
+        "position": {
+          "left": 0,
+          "top": 837.12,
+          "width": 1536,
+          "height": 26.88
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/wn6dc7eh",
+        "name": "TextBox 9",
+        "kind": "textbox",
+        "text": "Corte documental: 23 nov 2026 · Colombia",
+        "position": {
+          "left": 52.8,
+          "top": 840.96,
+          "width": 1363.2,
+          "height": 15.36
+        },
+        "style": {
+          "fontSize": 10.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/hofulsf2",
+        "name": "TextBox 10",
+        "kind": "textbox",
+        "text": "01",
+        "position": {
+          "left": 1454.4,
+          "top": 837.12,
+          "width": 33.6,
+          "height": 19.2
+        },
+        "style": {
+          "fontSize": 12,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "right"
+        }
+      }
+    ],
+    "notes": {
+      "text": "\nImagen de referencia: Vitaly Gariev, “Una mujer habla con un terapeuta en una oficina”, Unsplash. Licencia Unsplash. https://unsplash.com/es/fotos/una-mujer-habla-con-un-terapeuta-en-una-oficina-K_MSe-zglGI"
+    }
+  },
+  {
+    "id": "sl/hwbqtkby",
+    "index": 1,
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Slide 6 master"
+    },
+    "elements": [
+      {
+        "id": "sh/9072xkry",
+        "name": "TextBox 1",
+        "kind": "textbox",
+        "text": "Una emergencia de salud pública",
+        "position": {
+          "left": 72,
+          "top": 36.48,
+          "width": 1392,
+          "height": 63.36
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ozy1ofad",
+        "name": "TextBox 2",
+        "kind": "textbox",
+        "text": "La conducta suicida emerge de procesos acumulativos, no de una causa única.",
+        "position": {
+          "left": 74.88,
+          "top": 103.68,
+          "width": 1344,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/b29kza94",
+        "name": "Rounded Rectangle 3",
+        "kind": "shape",
+        "position": {
+          "left": 72,
+          "top": 196.8,
+          "width": 436.8,
+          "height": 196.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/a10jqpsj",
+        "name": "TextBox 4",
+        "kind": "textbox",
+        "text": "746.000",
+        "position": {
+          "left": 91.2,
+          "top": 220.8,
+          "width": 398.4,
+          "height": 78.72
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/x4r21kru",
+        "name": "TextBox 5",
+        "kind": "textbox",
+        "text": "muertes por suicidio en el mundo (OMS, 2023)",
+        "position": {
+          "left": 96,
+          "top": 304.32,
+          "width": 388.8,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo",
+          "color": "#DCD7E5",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/w3i1sfa9",
+        "name": "Rounded Rectangle 6",
+        "kind": "shape",
+        "position": {
+          "left": 532.8,
+          "top": 196.8,
+          "width": 436.8,
+          "height": 196.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/r65knqtk",
+        "name": "TextBox 7",
+        "kind": "textbox",
+        "text": "100.760",
+        "position": {
+          "left": 552,
+          "top": 220.8,
+          "width": 398.4,
+          "height": 78.72
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/q5wjelsz",
+        "name": "TextBox 8",
+        "kind": "textbox",
+        "text": "muertes en las Américas (2021)",
+        "position": {
+          "left": 556.8,
+          "top": 304.32,
+          "width": 388.8,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo",
+          "color": "#DCD7E5",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/ove9o7yd",
+        "name": "Rounded Rectangle 9",
+        "kind": "shape",
+        "position": {
+          "left": 993.6,
+          "top": 196.8,
+          "width": 436.8,
+          "height": 196.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/9wnqhczy",
+        "name": "TextBox 10",
+        "kind": "textbox",
+        "text": "15–29",
+        "position": {
+          "left": 1012.8,
+          "top": 220.8,
+          "width": 398.4,
+          "height": 78.72
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/mtwrmxg7",
+        "name": "TextBox 11",
+        "kind": "textbox",
+        "text": "segunda causa de defunción mundial en este ciclo vital",
+        "position": {
+          "left": 1017.6,
+          "top": 304.32,
+          "width": 388.8,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo",
+          "color": "#DCD7E5",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/nu58f2hs",
+        "name": "TextBox 12",
+        "kind": "textbox",
+        "text": "¿POR QUÉ ES PREVENIBLE?",
+        "position": {
+          "left": 72,
+          "top": 484.8,
+          "width": 307.2,
+          "height": 52.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/wjy9sry9",
+        "name": "TextBox 13",
+        "kind": "textbox",
+        "text": "Porque detectar señales y ofrecer ayuda a tiempo reduce el riesgo.",
+        "position": {
+          "left": 72,
+          "top": 549.12,
+          "width": 412.8,
+          "height": 86.4
+        },
+        "style": {
+          "fontSize": 29.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/xk7qlczu",
+        "name": "Rounded Rectangle 14",
+        "kind": "shape",
+        "position": {
+          "left": 504,
+          "top": 484.8,
+          "width": 955.2,
+          "height": 235.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ahwrqhgj",
+        "name": "TextBox 15",
+        "kind": "textbox",
+        "text": "Riesgo acumulativo",
+        "position": {
+          "left": 552,
+          "top": 516.48,
+          "width": 326.4,
+          "height": 38.4
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/bip8jmho",
+        "name": "TextBox 16",
+        "kind": "textbox",
+        "text": "CLÍNICO",
+        "position": {
+          "left": 552,
+          "top": 580.8,
+          "width": 201.6,
+          "height": 30.72
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/cnupgny5",
+        "name": "TextBox 17",
+        "kind": "textbox",
+        "text": "RELACIONAL",
+        "position": {
+          "left": 792,
+          "top": 580.8,
+          "width": 201.6,
+          "height": 30.72
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/do3q9szq",
+        "name": "TextBox 18",
+        "kind": "textbox",
+        "text": "SOCIAL",
+        "position": {
+          "left": 1032,
+          "top": 580.8,
+          "width": 201.6,
+          "height": 30.72
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/t8byxkn2",
+        "name": "TextBox 19",
+        "kind": "textbox",
+        "text": "depresión · ideación\nconsumo",
+        "position": {
+          "left": 552,
+          "top": 622.08,
+          "width": 211.2,
+          "height": 72
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/s72xofmh",
+        "name": "TextBox 20",
+        "kind": "textbox",
+        "text": "familia · pareja\nviolencia",
+        "position": {
+          "left": 792,
+          "top": 622.08,
+          "width": 211.2,
+          "height": 72
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/76twva5c",
+        "name": "TextBox 21",
+        "kind": "textbox",
+        "text": "desempleo · aislamiento\nacceso a servicios",
+        "position": {
+          "left": 1032,
+          "top": 622.08,
+          "width": 307.2,
+          "height": 72
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/65kfmpor",
+        "name": "Rectangle 22",
+        "kind": "shape",
+        "position": {
+          "left": 0,
+          "top": 837.12,
+          "width": 1536,
+          "height": 26.88
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/hcvy14ne",
+        "name": "TextBox 23",
+        "kind": "textbox",
+        "text": "Fuente: OMS (2026); OPS/OMS (2025)",
+        "position": {
+          "left": 52.8,
+          "top": 840.96,
+          "width": 1363.2,
+          "height": 15.36
+        },
+        "style": {
+          "fontSize": 10.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/gbmxszmt",
+        "name": "TextBox 24",
+        "kind": "textbox",
+        "text": "02",
+        "position": {
+          "left": 1454.4,
+          "top": 837.12,
+          "width": 33.6,
+          "height": 19.2
+        },
+        "style": {
+          "fontSize": 12,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "im/0ruxkv2l",
+        "kind": "image",
+        "position": {
+          "left": 72,
+          "top": 650,
+          "width": 370,
+          "height": 144
+        }
+      }
+    ],
+    "notes": {
+      "text": "\nImagen de referencia: MD Duran, “Group of people having a conversation in a circle”, Unsplash. Licencia Unsplash. https://unsplash.com/photos/group-of-people-having-a-conversation-in-a-circle-E0ylfF52C6M\n\nLa prevención es posible porque reconocer señales de riesgo permite acercarse, ofrecer apoyo y conectar con atención oportuna. Referencia: Ministerio de Salud y Protección Social, Prevención del Suicidio (2026), https://www.minsalud.gov.co/salud/publica/salud-mental/Paginas/prevencion-suicidio.aspx."
+    }
+  },
+  {
+    "id": "sl/ofy9wn61",
+    "index": 2,
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Slide 6 master"
+    },
+    "elements": [
+      {
+        "id": "sh/cza94vmx",
+        "name": "TextBox 1",
+        "kind": "textbox",
+        "text": "Colombia, 2019–2023",
+        "position": {
+          "left": 72,
+          "top": 36.48,
+          "width": 1392,
+          "height": 63.36
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/d0jax03i",
+        "name": "TextBox 2",
+        "kind": "textbox",
+        "text": "Tres fuentes describen dimensiones distintas de la misma realidad.",
+        "position": {
+          "left": 74.88,
+          "top": 103.68,
+          "width": 1344,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/298ryl4v",
+        "name": "Rounded Rectangle 3",
+        "kind": "shape",
+        "position": {
+          "left": 72,
+          "top": 196.8,
+          "width": 436.8,
+          "height": 196.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/3ah8rqlg",
+        "name": "TextBox 4",
+        "kind": "textbox",
+        "text": "16.211",
+        "position": {
+          "left": 91.2,
+          "top": 220.8,
+          "width": 398.4,
+          "height": 78.72
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/obq90bml",
+        "name": "TextBox 5",
+        "kind": "textbox",
+        "text": "muertes registradas · EVV/SISPRO",
+        "position": {
+          "left": 96,
+          "top": 304.32,
+          "width": 388.8,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo",
+          "color": "#DCD7E5",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/pcjqtg36",
+        "name": "Rounded Rectangle 6",
+        "kind": "shape",
+        "position": {
+          "left": 532.8,
+          "top": 196.8,
+          "width": 436.8,
+          "height": 196.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/m5cra54z",
+        "name": "TextBox 7",
+        "kind": "textbox",
+        "text": "3.195",
+        "position": {
+          "left": 552,
+          "top": 220.8,
+          "width": 398.4,
+          "height": 78.72
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/n6ls3alk",
+        "name": "TextBox 8",
+        "kind": "textbox",
+        "text": "casos forenses · INMLCF, 2023",
+        "position": {
+          "left": 556.8,
+          "top": 304.32,
+          "width": 388.8,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo",
+          "color": "#DCD7E5",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/n2l4fq98",
+        "name": "Rounded Rectangle 9",
+        "kind": "shape",
+        "position": {
+          "left": 993.6,
+          "top": 196.8,
+          "width": 436.8,
+          "height": 196.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/m1c3mlsn",
+        "name": "TextBox 10",
+        "kind": "textbox",
+        "text": "40.850",
+        "position": {
+          "left": 1012.8,
+          "top": 220.8,
+          "width": 398.4,
+          "height": 78.72
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/943mhgre",
+        "name": "TextBox 11",
+        "kind": "textbox",
+        "text": "intentos analizados · SIVIGILA, 2023",
+        "position": {
+          "left": 1017.6,
+          "top": 304.32,
+          "width": 388.8,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo",
+          "color": "#DCD7E5",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/83ulovat",
+        "name": "Rounded Rectangle 12",
+        "kind": "shape",
+        "position": {
+          "left": 72,
+          "top": 436.8,
+          "width": 1358.4,
+          "height": 254.4
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/v6l4jq94",
+        "name": "TextBox 13",
+        "kind": "textbox",
+        "text": "MUERTE",
+        "position": {
+          "left": 110.4,
+          "top": 475.2,
+          "width": 220.8,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/a5c3ql8z",
+        "name": "TextBox 14",
+        "kind": "textbox",
+        "text": "INTENTO",
+        "position": {
+          "left": 542.4,
+          "top": 475.2,
+          "width": 220.8,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/x8nml0ra",
+        "name": "TextBox 15",
+        "kind": "textbox",
+        "text": "IDEACIÓN",
+        "position": {
+          "left": 974.4,
+          "top": 475.2,
+          "width": 220.8,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/w7ulsvqp",
+        "name": "TextBox 16",
+        "kind": "textbox",
+        "text": "6,59 por 100.000\nINMLCF",
+        "position": {
+          "left": 110.4,
+          "top": 523.2,
+          "width": 307.2,
+          "height": 110.4
+        },
+        "style": {
+          "fontSize": 32,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ja54na9g",
+        "name": "TextBox 17",
+        "kind": "textbox",
+        "text": "78,3 por 100.000\nSIVIGILA",
+        "position": {
+          "left": 542.4,
+          "top": 523.2,
+          "width": 307.2,
+          "height": 110.4
+        },
+        "style": {
+          "fontSize": 32,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/i9w3u58v",
+        "name": "TextBox 18",
+        "kind": "textbox",
+        "text": "Pensamiento sin\nautorreporte establecido",
+        "position": {
+          "left": 974.4,
+          "top": 523.2,
+          "width": 345.6,
+          "height": 110.4
+        },
+        "style": {
+          "fontSize": 26.67,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/e10f2twf",
+        "name": "Rectangle 19",
+        "kind": "shape",
+        "position": {
+          "left": 0,
+          "top": 837.12,
+          "width": 1536,
+          "height": 26.88
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/f29gbyx0",
+        "name": "TextBox 20",
+        "kind": "textbox",
+        "text": "Fuentes: EVV/SISPRO, INMLCF, SIVIGILA/INS",
+        "position": {
+          "left": 52.8,
+          "top": 840.96,
+          "width": 1363.2,
+          "height": 15.36
+        },
+        "style": {
+          "fontSize": 10.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/03ix43e5",
+        "name": "TextBox 21",
+        "kind": "textbox",
+        "text": "03",
+        "position": {
+          "left": 1454.4,
+          "top": 837.12,
+          "width": 33.6,
+          "height": 19.2
+        },
+        "style": {
+          "fontSize": 12,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "right"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sl/jyx0ra1s",
+    "index": 3,
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Slide 6 master"
+    },
+    "elements": [
+      {
+        "id": "sh/1cj2d8b6",
+        "name": "TextBox 1",
+        "kind": "textbox",
+        "text": "La mortalidad no muestra una reducción sostenida",
+        "position": {
+          "left": 72,
+          "top": 36.48,
+          "width": 1392,
+          "height": 63.36
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/0ba143al",
+        "name": "TextBox 2",
+        "kind": "textbox",
+        "text": "EVV/SISPRO · tasa por 100.000 habitantes",
+        "position": {
+          "left": 74.88,
+          "top": 103.68,
+          "width": 1344,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "ch/v65knilw",
+        "name": "Chart 3",
+        "kind": "chart",
+        "position": {
+          "left": 72,
+          "top": 177.6,
+          "width": 979.2,
+          "height": 566.4
+        }
+      },
+      {
+        "id": "sh/ql8jytsj",
+        "name": "Rounded Rectangle 4",
+        "kind": "shape",
+        "position": {
+          "left": 1089.6,
+          "top": 196.8,
+          "width": 369.6,
+          "height": 475.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/doj29oba",
+        "name": "TextBox 5",
+        "kind": "textbox",
+        "text": "2023",
+        "position": {
+          "left": 1128,
+          "top": 235.2,
+          "width": 292.8,
+          "height": 52.8
+        },
+        "style": {
+          "fontSize": 42.67,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/sna103ap",
+        "name": "TextBox 6",
+        "kind": "textbox",
+        "text": "5,99",
+        "position": {
+          "left": 1128,
+          "top": 302.4,
+          "width": 292.8,
+          "height": 72
+        },
+        "style": {
+          "fontSize": 48,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/3ihk3et8",
+        "name": "TextBox 7",
+        "kind": "textbox",
+        "text": "por 100.000",
+        "position": {
+          "left": 1128,
+          "top": 379.2,
+          "width": 292.8,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo",
+          "color": "#DCD7E5",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/ih8ju9sn",
+        "name": "TextBox 8",
+        "kind": "textbox",
+        "text": "Pico forense:\n3.195 casos",
+        "position": {
+          "left": 1128,
+          "top": 491.52,
+          "width": 292.8,
+          "height": 100.8
+        },
+        "style": {
+          "fontSize": 26.67,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/kbm987y5",
+        "name": "Rectangle 9",
+        "kind": "shape",
+        "position": {
+          "left": 0,
+          "top": 837.12,
+          "width": 1536,
+          "height": 26.88
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/5cva1cfq",
+        "name": "TextBox 10",
+        "kind": "textbox",
+        "text": "Fuentes: Minsalud, ASIS (2024); INMLCF (2023)",
+        "position": {
+          "left": 52.8,
+          "top": 840.96,
+          "width": 1363.2,
+          "height": 15.36
+        },
+        "style": {
+          "fontSize": 10.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/i94r6xgz",
+        "name": "TextBox 11",
+        "kind": "textbox",
+        "text": "04",
+        "position": {
+          "left": 1454.4,
+          "top": 837.12,
+          "width": 33.6,
+          "height": 19.2
+        },
+        "style": {
+          "fontSize": 12,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "right"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sl/i107q5of",
+    "index": 4,
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Slide 6 master"
+    },
+    "elements": [
+      {
+        "id": "sh/dgbulwnm",
+        "name": "TextBox 1",
+        "kind": "textbox",
+        "text": "Una paradoja de género",
+        "position": {
+          "left": 72,
+          "top": 36.48,
+          "width": 1392,
+          "height": 63.36
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/cf2tcr61",
+        "name": "TextBox 2",
+        "kind": "textbox",
+        "text": "La frecuencia no fatal y la mortalidad siguen trayectorias diferentes.",
+        "position": {
+          "left": 74.88,
+          "top": 103.68,
+          "width": 1344,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/z2tcnm5s",
+        "name": "Rounded Rectangle 3",
+        "kind": "shape",
+        "position": {
+          "left": 72,
+          "top": 177.6,
+          "width": 686.4,
+          "height": 552
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/yhkbe1o7",
+        "name": "TextBox 4",
+        "kind": "textbox",
+        "text": "MUERTES",
+        "position": {
+          "left": 110.4,
+          "top": 216,
+          "width": 240,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/l4bupwny",
+        "name": "TextBox 5",
+        "kind": "textbox",
+        "text": "79,5%",
+        "position": {
+          "left": 110.4,
+          "top": 292.8,
+          "width": 556.8,
+          "height": 86.4
+        },
+        "style": {
+          "fontSize": 58.67,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/032tgr6d",
+        "name": "TextBox 6",
+        "kind": "textbox",
+        "text": "hombres · EVV/SISPRO 2019–2023",
+        "position": {
+          "left": 110.4,
+          "top": 398.4,
+          "width": 566.4,
+          "height": 43.2
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/n6dcr65o",
+        "name": "Rectangle 7",
+        "kind": "shape",
+        "position": {
+          "left": 110.4,
+          "top": 494.4,
+          "width": 499.2,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/m5kbi1oj",
+        "name": "Rectangle 8",
+        "kind": "shape",
+        "position": {
+          "left": 110.4,
+          "top": 494.4,
+          "width": 397.44,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/w32dkbuh",
+        "name": "TextBox 9",
+        "kind": "textbox",
+        "text": "aprox. 3 veces más riesgo de morir",
+        "position": {
+          "left": 110.4,
+          "top": 561.6,
+          "width": 556.8,
+          "height": 52.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/x4vedgvm",
+        "name": "Rounded Rectangle 10",
+        "kind": "shape",
+        "position": {
+          "left": 782.4,
+          "top": 177.6,
+          "width": 676.8,
+          "height": 552
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ahkvi1cb",
+        "name": "TextBox 11",
+        "kind": "textbox",
+        "text": "INTENTOS",
+        "position": {
+          "left": 820.8,
+          "top": 216,
+          "width": 240,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/v2twb6dw",
+        "name": "TextBox 12",
+        "kind": "textbox",
+        "text": "64,9%",
+        "position": {
+          "left": 820.8,
+          "top": 292.8,
+          "width": 556.8,
+          "height": 86.4
+        },
+        "style": {
+          "fontSize": 58.67,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/k7mxovud",
+        "name": "TextBox 13",
+        "kind": "textbox",
+        "text": "mujeres · SIVIGILA 2023",
+        "position": {
+          "left": 820.8,
+          "top": 398.4,
+          "width": 566.4,
+          "height": 43.2
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/58vehgvy",
+        "name": "Rectangle 14",
+        "kind": "shape",
+        "position": {
+          "left": 820.8,
+          "top": 494.4,
+          "width": 499.2,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/i54fmlc7",
+        "name": "Rectangle 15",
+        "kind": "shape",
+        "position": {
+          "left": 820.8,
+          "top": 494.4,
+          "width": 324.48,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/j6dwfqds",
+        "name": "TextBox 16",
+        "kind": "textbox",
+        "text": "Necesidad de enfoques diferenciados",
+        "position": {
+          "left": 820.8,
+          "top": 561.6,
+          "width": 556.8,
+          "height": 52.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/sb6xsvu9",
+        "name": "Rectangle 17",
+        "kind": "shape",
+        "position": {
+          "left": 0,
+          "top": 837.12,
+          "width": 1536,
+          "height": 26.88
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/tcfel0vu",
+        "name": "TextBox 18",
+        "kind": "textbox",
+        "text": "Fuentes: EVV/SISPRO (2019–2023); SIVIGILA/INS (2023)",
+        "position": {
+          "left": 52.8,
+          "top": 840.96,
+          "width": 1363.2,
+          "height": 15.36
+        },
+        "style": {
+          "fontSize": 10.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/hgrmpwj2",
+        "name": "TextBox 19",
+        "kind": "textbox",
+        "text": "05",
+        "position": {
+          "left": 1454.4,
+          "top": 837.12,
+          "width": 33.6,
+          "height": 19.2
+        },
+        "style": {
+          "fontSize": 12,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "right"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sl/x8f69ofe",
+    "index": 5,
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Slide 6 master"
+    },
+    "elements": [
+      {
+        "id": "sh/yhg7epsj",
+        "name": "TextBox 1",
+        "kind": "textbox",
+        "text": "La juventud concentra el riesgo no fatal",
+        "position": {
+          "left": 72,
+          "top": 36.48,
+          "width": 1392,
+          "height": 63.36
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/zi98nu94",
+        "name": "TextBox 2",
+        "kind": "textbox",
+        "text": "Edad · intentos notificados · Colombia 2023",
+        "position": {
+          "left": 74.88,
+          "top": 103.68,
+          "width": 1344,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/87ipkzal",
+        "name": "Rounded Rectangle 3",
+        "kind": "shape",
+        "position": {
+          "left": 72,
+          "top": 196.8,
+          "width": 436.8,
+          "height": 196.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/98rqt4r6",
+        "name": "TextBox 4",
+        "kind": "textbox",
+        "text": "72,9%",
+        "position": {
+          "left": 91.2,
+          "top": 220.8,
+          "width": 398.4,
+          "height": 78.72
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/ml07i9sv",
+        "name": "TextBox 5",
+        "kind": "textbox",
+        "text": "entre 10 y 29 años",
+        "position": {
+          "left": 96,
+          "top": 304.32,
+          "width": 388.8,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo",
+          "color": "#DCD7E5",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/7m98ru9g",
+        "name": "Rounded Rectangle 6",
+        "kind": "shape",
+        "position": {
+          "left": 532.8,
+          "top": 196.8,
+          "width": 436.8,
+          "height": 196.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/oryp8fah",
+        "name": "TextBox 7",
+        "kind": "textbox",
+        "text": "64,9%",
+        "position": {
+          "left": 552,
+          "top": 220.8,
+          "width": 398.4,
+          "height": 78.72
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/pc76hkr2",
+        "name": "TextBox 8",
+        "kind": "textbox",
+        "text": "de los intentos corresponde a mujeres",
+        "position": {
+          "left": 556.8,
+          "top": 304.32,
+          "width": 388.8,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo",
+          "color": "#DCD7E5",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/h4bupgn6",
+        "name": "Rounded Rectangle 9",
+        "kind": "shape",
+        "position": {
+          "left": 993.6,
+          "top": 196.8,
+          "width": 436.8,
+          "height": 196.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/w32twb6l",
+        "name": "TextBox 10",
+        "kind": "textbox",
+        "text": "35×",
+        "position": {
+          "left": 1012.8,
+          "top": 220.8,
+          "width": 398.4,
+          "height": 78.72
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/v2tcn650",
+        "name": "TextBox 11",
+        "kind": "textbox",
+        "text": "riesgo relativo ajustado · 15–19 vs. 5–9",
+        "position": {
+          "left": 1017.6,
+          "top": 304.32,
+          "width": 388.8,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo",
+          "color": "#DCD7E5",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/u1kbu1ov",
+        "name": "Rounded Rectangle 12",
+        "kind": "shape",
+        "position": {
+          "left": 72,
+          "top": 436.8,
+          "width": 1358.4,
+          "height": 244.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/5svutgni",
+        "name": "TextBox 13",
+        "kind": "textbox",
+        "text": "10–14",
+        "position": {
+          "left": 120,
+          "top": 475.2,
+          "width": 211.2,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 26.67,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/47mt0b6x",
+        "name": "TextBox 14",
+        "kind": "textbox",
+        "text": "15–19",
+        "position": {
+          "left": 456,
+          "top": 475.2,
+          "width": 211.2,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 26.67,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/j6dcr65c",
+        "name": "TextBox 15",
+        "kind": "textbox",
+        "text": "20–29",
+        "position": {
+          "left": 792,
+          "top": 475.2,
+          "width": 211.2,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 26.67,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/i54bylor",
+        "name": "TextBox 16",
+        "kind": "textbox",
+        "text": "incidencia creciente\nen mujeres",
+        "position": {
+          "left": 120,
+          "top": 532.8,
+          "width": 264,
+          "height": 91.2
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Heebo Light",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/twfux0ne",
+        "name": "TextBox 17",
+        "kind": "textbox",
+        "text": "mayor incidencia\nhistórica femenina",
+        "position": {
+          "left": 456,
+          "top": 532.8,
+          "width": 264,
+          "height": 91.2
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Heebo Light",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/svmt4v6t",
+        "name": "TextBox 18",
+        "kind": "textbox",
+        "text": "38,9% de las muertes\n2019–2023",
+        "position": {
+          "left": 792,
+          "top": 532.8,
+          "width": 288,
+          "height": 91.2
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Heebo Light",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/cbe5g3ih",
+        "name": "TextBox 19",
+        "kind": "textbox",
+        "text": "Atención temprana en escuela y universidad",
+        "position": {
+          "left": 1092,
+          "top": 617,
+          "width": 330,
+          "height": 55
+        },
+        "style": {
+          "fontSize": 21.36,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/dcnm98zm",
+        "name": "Rectangle 20",
+        "kind": "shape",
+        "position": {
+          "left": 0,
+          "top": 837.12,
+          "width": 1536,
+          "height": 26.88
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/qpwnet0b",
+        "name": "TextBox 21",
+        "kind": "textbox",
+        "text": "Fuentes: SIVIGILA/INS (2023); EVV/SISPRO (2019–2023)",
+        "position": {
+          "left": 52.8,
+          "top": 840.96,
+          "width": 1363.2,
+          "height": 15.36
+        },
+        "style": {
+          "fontSize": 10.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/bq547yhw",
+        "name": "TextBox 22",
+        "kind": "textbox",
+        "text": "06",
+        "position": {
+          "left": 1454.4,
+          "top": 837.12,
+          "width": 33.6,
+          "height": 19.2
+        },
+        "style": {
+          "fontSize": 12,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "im/neh8na9g",
+        "kind": "image",
+        "position": {
+          "left": 1092,
+          "top": 452,
+          "width": 330,
+          "height": 155
+        }
+      }
+    ],
+    "notes": {
+      "text": "\nImagen de referencia: Vitaly Gariev, “Two students looking at a smartphone in class”, Unsplash. Licencia Unsplash. https://unsplash.com/photos/two-students-looking-at-a-smartphone-in-class-jIZnT7iqars"
+    }
+  },
+  {
+    "id": "sl/gnmp4jqx",
+    "index": 6,
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Slide 6 master"
+    },
+    "elements": [
+      {
+        "id": "sh/cb2tkvap",
+        "name": "TextBox 1",
+        "kind": "textbox",
+        "text": "Tasas mayores en grupos con más exposición social",
+        "position": {
+          "left": 72,
+          "top": 36.48,
+          "width": 1392,
+          "height": 63.36
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/dcbud0ra",
+        "name": "TextBox 2",
+        "kind": "textbox",
+        "text": "Cada flecha compara tasas por 100.000 entre grupos con exposición baja y alta. Es una asociación, no causalidad.",
+        "position": {
+          "left": 74.88,
+          "top": 103.68,
+          "width": 1344,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "im/jq14rap8",
+        "name": "Picture 3",
+        "kind": "image",
+        "position": {
+          "left": 1022.4,
+          "top": 148.8,
+          "width": 436.8,
+          "height": 667.2
+        }
+      },
+      {
+        "id": "sh/zedcfa9g",
+        "name": "Rectangle 4",
+        "kind": "shape",
+        "position": {
+          "left": 1022.4,
+          "top": 148.8,
+          "width": 436.8,
+          "height": 667.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/kzmdova1",
+        "name": "Rectangle 5",
+        "kind": "shape",
+        "position": {
+          "left": 1022.4,
+          "top": 148.8,
+          "width": 436.8,
+          "height": 667.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/l0vuh0rm",
+        "name": "TextBox 6",
+        "kind": "textbox",
+        "text": "VAUPÉS · 2023",
+        "position": {
+          "left": 1065.6,
+          "top": 196.8,
+          "width": 350.4,
+          "height": 38.4
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/eh0ba1sr",
+        "name": "TextBox 7",
+        "kind": "textbox",
+        "text": "50,69",
+        "position": {
+          "left": 1065.6,
+          "top": 261.12,
+          "width": 350.4,
+          "height": 72
+        },
+        "style": {
+          "fontSize": 53.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/fi9c369c",
+        "name": "TextBox 8",
+        "kind": "textbox",
+        "text": "Muertes por 100.000\nNacional: 5,99",
+        "position": {
+          "left": 1065.6,
+          "top": 340.8,
+          "width": 350.4,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/baxkjqlk",
+        "name": "TextBox 9",
+        "kind": "textbox",
+        "text": "198,8",
+        "position": {
+          "left": 1065.6,
+          "top": 453.12,
+          "width": 350.4,
+          "height": 72
+        },
+        "style": {
+          "fontSize": 53.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/a9ojq5kz",
+        "name": "TextBox 10",
+        "kind": "textbox",
+        "text": "Intentos por 100.000\nNacional: 78,3",
+        "position": {
+          "left": 1065.6,
+          "top": 532.8,
+          "width": 350.4,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/xcz2l03q",
+        "name": "TextBox 11",
+        "kind": "shape",
+        "position": {
+          "left": 1065.6,
+          "top": 686.4,
+          "width": 350.4,
+          "height": 43.2
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/cbq1sv25",
+        "name": "TextBox 12",
+        "kind": "textbox",
+        "text": "Desempleo de larga duración",
+        "position": {
+          "left": 72,
+          "top": 196.8,
+          "width": 288,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/n6x0fqlo",
+        "name": "TextBox 13",
+        "kind": "textbox",
+        "text": "5,4 → 14,1",
+        "position": {
+          "left": 72,
+          "top": 249.6,
+          "width": 307.2,
+          "height": 55.68
+        },
+        "style": {
+          "fontSize": 37.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/25ojml43",
+        "name": "TextBox 14",
+        "kind": "textbox",
+        "text": "exposición menor → mayor",
+        "position": {
+          "left": 360,
+          "top": 259.2,
+          "width": 211.2,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/p8fih03e",
+        "name": "Rectangle 15",
+        "kind": "shape",
+        "position": {
+          "left": 72,
+          "top": 317.76,
+          "width": 787.2,
+          "height": 7.68
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/o761ov2t",
+        "name": "TextBox 16",
+        "kind": "textbox",
+        "text": "Violencia de género",
+        "position": {
+          "left": 72,
+          "top": 345.6,
+          "width": 288,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/f2d0b6lc",
+        "name": "TextBox 17",
+        "kind": "textbox",
+        "text": "4,9 → 12,6",
+        "position": {
+          "left": 72,
+          "top": 398.4,
+          "width": 307.2,
+          "height": 55.68
+        },
+        "style": {
+          "fontSize": 37.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/eh4jil4r",
+        "name": "TextBox 18",
+        "kind": "textbox",
+        "text": "exposición menor → mayor",
+        "position": {
+          "left": 360,
+          "top": 408,
+          "width": 211.2,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/id4ju1oz",
+        "name": "Rectangle 19",
+        "kind": "shape",
+        "position": {
+          "left": 72,
+          "top": 466.56,
+          "width": 787.2,
+          "height": 7.68
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/jedkn654",
+        "name": "TextBox 20",
+        "kind": "textbox",
+        "text": "Trastornos por consumo de alcohol",
+        "position": {
+          "left": 72,
+          "top": 494.4,
+          "width": 410,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/4fm1wb6p",
+        "name": "TextBox 21",
+        "kind": "textbox",
+        "text": "5,3 → 7,8",
+        "position": {
+          "left": 72,
+          "top": 547.2,
+          "width": 307.2,
+          "height": 55.68
+        },
+        "style": {
+          "fontSize": 37.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/50v2pgna",
+        "name": "TextBox 22",
+        "kind": "textbox",
+        "text": "exposición menor → mayor",
+        "position": {
+          "left": 360,
+          "top": 556.8,
+          "width": 211.2,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/q143ylov",
+        "name": "Rectangle 23",
+        "kind": "shape",
+        "position": {
+          "left": 72,
+          "top": 615.36,
+          "width": 787.2,
+          "height": 7.68
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/r2dkrq5g",
+        "name": "TextBox 24",
+        "kind": "textbox",
+        "text": "Ambas tasas superan el promedio en:",
+        "position": {
+          "left": 595.2,
+          "top": 196.8,
+          "width": 410,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/s3ml0v61",
+        "name": "TextBox 25",
+        "kind": "textbox",
+        "text": "Vaupés · Caldas · Risaralda\nQuindío · Boyacá · Nariño",
+        "position": {
+          "left": 595.2,
+          "top": 244.8,
+          "width": 340.8,
+          "height": 120
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/d4f2t0nm",
+        "name": "TextBox 26",
+        "kind": "textbox",
+        "text": "Respuesta territorial",
+        "position": {
+          "left": 595.2,
+          "top": 646,
+          "width": 380,
+          "height": 36
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/e5o32lor",
+        "name": "Rectangle 27",
+        "kind": "shape",
+        "position": {
+          "left": 0,
+          "top": 837.12,
+          "width": 1536,
+          "height": 26.88
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/f6xkvq5c",
+        "name": "TextBox 28",
+        "kind": "textbox",
+        "text": "Fuentes: Minsalud, ASIS (2024); EVV/SISPRO (muertes); SIVIGILA/INS (intentos), 2023",
+        "position": {
+          "left": 52.8,
+          "top": 840.96,
+          "width": 1363.2,
+          "height": 15.36
+        },
+        "style": {
+          "fontSize": 9.6,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/p0zmlk7u",
+        "name": "TextBox 29",
+        "kind": "textbox",
+        "text": "07",
+        "position": {
+          "left": 1454.4,
+          "top": 837.12,
+          "width": 33.6,
+          "height": 19.2
+        },
+        "style": {
+          "fontSize": 12,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/ozq5szq9",
+        "name": "Territorial response detail",
+        "kind": "textbox",
+        "text": "Ampliar el acceso a salud mental y redes comunitarias.",
+        "position": {
+          "left": 595.2,
+          "top": 688,
+          "width": 380,
+          "height": 66
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      }
+    ],
+    "notes": {
+      "text": "\n\nLas flechas comparan la tasa de suicidio entre departamentos con menor y mayor nivel de exposición a cada determinante social. Son gradientes ecológicos descriptivos y no prueban causalidad. En Vaupés, 50,69 corresponde a muertes y 198,8 a intentos por 100.000 habitantes en 2023; 5,99 y 78,3 son las tasas nacionales respectivas. Referencia del informe: “Informe_Suicidio_Colombia.md”, sección 5, con datos del ASIS (2024), EVV/SISPRO y SIVIGILA/INS."
+    }
+  },
+  {
+    "id": "sl/fu1gfa1s",
+    "index": 7,
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Slide 6 master"
+    },
+    "elements": [
+      {
+        "id": "sh/18byd4zy",
+        "name": "TextBox 1",
+        "kind": "textbox",
+        "text": "¿Qué se asocia con el riesgo?",
+        "position": {
+          "left": 72,
+          "top": 36.48,
+          "width": 1392,
+          "height": 63.36
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/g72x4zyd",
+        "name": "TextBox 2",
+        "kind": "textbox",
+        "text": "Factores de riesgo acumulados; ningún factor explica por sí solo el desenlace.",
+        "position": {
+          "left": 74.88,
+          "top": 103.68,
+          "width": 1344,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ri9g7uhw",
+        "name": "Rounded Rectangle 3",
+        "kind": "shape",
+        "position": {
+          "left": 72,
+          "top": 196.8,
+          "width": 254.4,
+          "height": 475.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/6h0fypgb",
+        "name": "TextBox 4",
+        "kind": "textbox",
+        "text": "1",
+        "position": {
+          "left": 86.4,
+          "top": 216,
+          "width": 48,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/tkby9kzm",
+        "name": "TextBox 5",
+        "kind": "textbox",
+        "text": "CLÍNICO",
+        "position": {
+          "left": 86.4,
+          "top": 273.6,
+          "width": 216,
+          "height": 52.8
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/sjix0zy1",
+        "name": "TextBox 6",
+        "kind": "textbox",
+        "text": "45,3% antecedente psiquiátrico\n90,1% depresión dentro de ese grupo",
+        "position": {
+          "left": 86.4,
+          "top": 350.4,
+          "width": 216,
+          "height": 235.2
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/je9g3ahk",
+        "name": "Rounded Rectangle 7",
+        "kind": "shape",
+        "position": {
+          "left": 364.8,
+          "top": 196.8,
+          "width": 254.4,
+          "height": 475.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/id0fu50z",
+        "name": "TextBox 8",
+        "kind": "textbox",
+        "text": "2",
+        "position": {
+          "left": 379.2,
+          "top": 216,
+          "width": 48,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/o7ydoret",
+        "name": "TextBox 9",
+        "kind": "textbox",
+        "text": "HISTORIA",
+        "position": {
+          "left": 379.2,
+          "top": 273.6,
+          "width": 216,
+          "height": 52.8
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/98rehwve",
+        "name": "TextBox 10",
+        "kind": "textbox",
+        "text": "45,1% intentos previos\n39,3% ideación persistente",
+        "position": {
+          "left": 379.2,
+          "top": 350.4,
+          "width": 216,
+          "height": 235.2
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/m5gvmhwn",
+        "name": "Rounded Rectangle 11",
+        "kind": "shape",
+        "position": {
+          "left": 657.6,
+          "top": 196.8,
+          "width": 254.4,
+          "height": 475.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/n6pwfmd8",
+        "name": "TextBox 12",
+        "kind": "textbox",
+        "text": "3",
+        "position": {
+          "left": 672,
+          "top": 216,
+          "width": 48,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/0jydkreh",
+        "name": "TextBox 13",
+        "kind": "textbox",
+        "text": "CRISIS",
+        "position": {
+          "left": 672,
+          "top": 273.6,
+          "width": 216,
+          "height": 52.8
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/1k7edwv2",
+        "name": "TextBox 14",
+        "kind": "textbox",
+        "text": "36,4% problemas familiares\n27,1% conflicto con pareja",
+        "position": {
+          "left": 672,
+          "top": 350.4,
+          "width": 216,
+          "height": 235.2
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ehgvihwr",
+        "name": "Rounded Rectangle 15",
+        "kind": "shape",
+        "position": {
+          "left": 950.4,
+          "top": 196.8,
+          "width": 254.4,
+          "height": 475.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/zipwbmdc",
+        "name": "TextBox 16",
+        "kind": "textbox",
+        "text": "4",
+        "position": {
+          "left": 964.8,
+          "top": 216,
+          "width": 48,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/kfixwbe1",
+        "name": "TextBox 17",
+        "kind": "textbox",
+        "text": "CONTEXTO",
+        "position": {
+          "left": 964.8,
+          "top": 273.6,
+          "width": 216,
+          "height": 52.8
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/lgbepgvm",
+        "name": "TextBox 18",
+        "kind": "textbox",
+        "text": "desempleo · violencia\nconsumo · aislamiento",
+        "position": {
+          "left": 964.8,
+          "top": 350.4,
+          "width": 216,
+          "height": 235.2
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/tw7e9gnq",
+        "name": "Rounded Rectangle 19",
+        "kind": "shape",
+        "position": {
+          "left": 1243.2,
+          "top": 196.8,
+          "width": 254.4,
+          "height": 475.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/svydgb65",
+        "name": "TextBox 20",
+        "kind": "textbox",
+        "text": "5",
+        "position": {
+          "left": 1257.6,
+          "top": 216,
+          "width": 48,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/7u5w765k",
+        "name": "TextBox 21",
+        "kind": "textbox",
+        "text": "ACCESO",
+        "position": {
+          "left": 1257.6,
+          "top": 273.6,
+          "width": 216,
+          "height": 52.8
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/6twve1oz",
+        "name": "TextBox 22",
+        "kind": "textbox",
+        "text": "brecha de atención\nrestricción de medios como medida de prevención",
+        "position": {
+          "left": 1257.6,
+          "top": 350.4,
+          "width": 216,
+          "height": 235.2
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/5sne5wne",
+        "name": "TextBox 23",
+        "kind": "textbox",
+        "text": "Interacción antes que causalidad lineal",
+        "position": {
+          "left": 72,
+          "top": 705.6,
+          "width": 1363.2,
+          "height": 43.2
+        },
+        "style": {
+          "fontSize": 22.67,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/kredcr6t",
+        "name": "Rectangle 24",
+        "kind": "shape",
+        "position": {
+          "left": 0,
+          "top": 837.12,
+          "width": 1536,
+          "height": 26.88
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/jq5w365o",
+        "name": "TextBox 25",
+        "kind": "textbox",
+        "text": "Fuente: SIVIGILA/INS (2023); OMS/OPS",
+        "position": {
+          "left": 52.8,
+          "top": 840.96,
+          "width": 1363.2,
+          "height": 15.36
+        },
+        "style": {
+          "fontSize": 10.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/i5wva1o3",
+        "name": "TextBox 26",
+        "kind": "textbox",
+        "text": "08",
+        "position": {
+          "left": 1454.4,
+          "top": 837.12,
+          "width": 33.6,
+          "height": 19.2
+        },
+        "style": {
+          "fontSize": 12,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "right"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sl/udsvah03",
+    "index": 8,
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Slide 6 master"
+    },
+    "elements": [
+      {
+        "id": "sh/1cfmhgne",
+        "name": "TextBox 1",
+        "kind": "textbox",
+        "text": "El dato incompleto puede invisibilizar poblaciones",
+        "position": {
+          "left": 72,
+          "top": 36.48,
+          "width": 1392,
+          "height": 63.36
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/0b65obm9",
+        "name": "TextBox 2",
+        "kind": "textbox",
+        "text": "Brechas registradas en el corte preliminar de 2025.",
+        "position": {
+          "left": 74.88,
+          "top": 103.68,
+          "width": 1344,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/nex4jq5k",
+        "name": "Rounded Rectangle 3",
+        "kind": "shape",
+        "position": {
+          "left": 72,
+          "top": 196.8,
+          "width": 436.8,
+          "height": 196.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/mdonql4z",
+        "name": "TextBox 4",
+        "kind": "textbox",
+        "text": "53%",
+        "position": {
+          "left": 91.2,
+          "top": 220.8,
+          "width": 398.4,
+          "height": 78.72
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/9gzml0nq",
+        "name": "TextBox 5",
+        "kind": "textbox",
+        "text": "motivo sin registrar",
+        "position": {
+          "left": 96,
+          "top": 304.32,
+          "width": 388.8,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo",
+          "color": "#DCD7E5",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/ofq5svm5",
+        "name": "Rounded Rectangle 6",
+        "kind": "shape",
+        "position": {
+          "left": 532.8,
+          "top": 196.8,
+          "width": 436.8,
+          "height": 196.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/bih4na5w",
+        "name": "TextBox 7",
+        "kind": "textbox",
+        "text": "94,4%",
+        "position": {
+          "left": 552,
+          "top": 220.8,
+          "width": 398.4,
+          "height": 78.72
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/ah8nu54b",
+        "name": "TextBox 8",
+        "kind": "textbox",
+        "text": "pertenencia étnica sin registrar",
+        "position": {
+          "left": 556.8,
+          "top": 304.32,
+          "width": 388.8,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo",
+          "color": "#DCD7E5",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/oza1gfyh",
+        "name": "Rounded Rectangle 9",
+        "kind": "shape",
+        "position": {
+          "left": 993.6,
+          "top": 196.8,
+          "width": 436.8,
+          "height": 196.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/p0ji9kf2",
+        "name": "TextBox 10",
+        "kind": "textbox",
+        "text": "40,1%",
+        "position": {
+          "left": 1012.8,
+          "top": 220.8,
+          "width": 398.4,
+          "height": 78.72
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/2xsjepgb",
+        "name": "TextBox 11",
+        "kind": "textbox",
+        "text": "identidad de género sin registro",
+        "position": {
+          "left": 1017.6,
+          "top": 304.32,
+          "width": 388.8,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo",
+          "color": "#DCD7E5",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/3y107axw",
+        "name": "Rounded Rectangle 12",
+        "kind": "shape",
+        "position": {
+          "left": 72,
+          "top": 436.8,
+          "width": 1358.4,
+          "height": 240
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/cnu1kzyd",
+        "name": "TextBox 13",
+        "kind": "textbox",
+        "text": "CONSECUENCIA",
+        "position": {
+          "left": 110.4,
+          "top": 475.2,
+          "width": 230.4,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/do3id4fy",
+        "name": "TextBox 14",
+        "kind": "textbox",
+        "text": "Prevenir de forma diferenciada requiere datos comparables,\nsensibles y reconciliados entre sistemas.",
+        "position": {
+          "left": 110.4,
+          "top": 528,
+          "width": 768,
+          "height": 100.8
+        },
+        "style": {
+          "fontSize": 29.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/qlcjipgn",
+        "name": "TextBox 15",
+        "kind": "textbox",
+        "text": "INMLCF",
+        "position": {
+          "left": 993.6,
+          "top": 489.6,
+          "width": 115.2,
+          "height": 28.8
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/bml0buxs",
+        "name": "TextBox 16",
+        "kind": "textbox",
+        "text": "EVV/SISPRO",
+        "position": {
+          "left": 993.6,
+          "top": 542.4,
+          "width": 211.2,
+          "height": 28.8
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/0ru1ozyp",
+        "name": "TextBox 17",
+        "kind": "textbox",
+        "text": "SIVIGILA",
+        "position": {
+          "left": 993.6,
+          "top": 595.2,
+          "width": 115.2,
+          "height": 28.8
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/lsn2h4fa",
+        "name": "TextBox 18",
+        "kind": "textbox",
+        "text": "RIPS",
+        "position": {
+          "left": 1248,
+          "top": 489.6,
+          "width": 115.2,
+          "height": 28.8
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/98ji147e",
+        "name": "TextBox 19",
+        "kind": "textbox",
+        "text": "corrección de vacíos",
+        "position": {
+          "left": 1248,
+          "top": 542.4,
+          "width": 163.2,
+          "height": 81.6
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/87a18zqt",
+        "name": "Rectangle 20",
+        "kind": "shape",
+        "position": {
+          "left": 0,
+          "top": 837.12,
+          "width": 1536,
+          "height": 26.88
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/76h0zup8",
+        "name": "TextBox 21",
+        "kind": "textbox",
+        "text": "Fuente: Minsalud, INMLCF · corte preliminar 1 ene–30 sep 2025",
+        "position": {
+          "left": 52.8,
+          "top": 840.96,
+          "width": 1363.2,
+          "height": 15.36
+        },
+        "style": {
+          "fontSize": 10.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ml8j6p8n",
+        "name": "TextBox 22",
+        "kind": "textbox",
+        "text": "09",
+        "position": {
+          "left": 1454.4,
+          "top": 837.12,
+          "width": 33.6,
+          "height": 19.2
+        },
+        "style": {
+          "fontSize": 12,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "right"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sl/m90b6t0r",
+    "index": 9,
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Slide 6 master"
+    },
+    "elements": [
+      {
+        "id": "sh/xc3mho32",
+        "name": "TextBox 1",
+        "kind": "textbox",
+        "text": "Corte preliminar 2025",
+        "position": {
+          "left": 72,
+          "top": 36.48,
+          "width": 1392,
+          "height": 63.36
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/cbu58j2h",
+        "name": "TextBox 2",
+        "kind": "textbox",
+        "text": "Datos sujetos a ajuste · no usar como cifra definitiva.",
+        "position": {
+          "left": 74.88,
+          "top": 103.68,
+          "width": 1344,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/zelojyl8",
+        "name": "Rounded Rectangle 3",
+        "kind": "shape",
+        "position": {
+          "left": 72,
+          "top": 196.8,
+          "width": 436.8,
+          "height": 196.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ydcnatkn",
+        "name": "TextBox 4",
+        "kind": "textbox",
+        "text": "2.066",
+        "position": {
+          "left": 91.2,
+          "top": 220.8,
+          "width": 398.4,
+          "height": 78.72
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/l036l83y",
+        "name": "TextBox 5",
+        "kind": "textbox",
+        "text": "casos registrados",
+        "position": {
+          "left": 96,
+          "top": 304.32,
+          "width": 388.8,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo",
+          "color": "#DCD7E5",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/kzu5c32t",
+        "name": "Rounded Rectangle 6",
+        "kind": "shape",
+        "position": {
+          "left": 532.8,
+          "top": 196.8,
+          "width": 436.8,
+          "height": 196.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/725onyl4",
+        "name": "TextBox 7",
+        "kind": "textbox",
+        "text": "79%",
+        "position": {
+          "left": 552,
+          "top": 220.8,
+          "width": 398.4,
+          "height": 78.72
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/m1cnetkj",
+        "name": "TextBox 8",
+        "kind": "textbox",
+        "text": "hombres",
+        "position": {
+          "left": 556.8,
+          "top": 304.32,
+          "width": 388.8,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo",
+          "color": "#DCD7E5",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/s7yt4b21",
+        "name": "Rounded Rectangle 9",
+        "kind": "shape",
+        "position": {
+          "left": 993.6,
+          "top": 196.8,
+          "width": 436.8,
+          "height": 196.8
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/d87uxg3m",
+        "name": "TextBox 10",
+        "kind": "textbox",
+        "text": "21%",
+        "position": {
+          "left": 1012.8,
+          "top": 220.8,
+          "width": 398.4,
+          "height": 78.72
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/q5gb21kb",
+        "name": "TextBox 11",
+        "kind": "textbox",
+        "text": "mujeres",
+        "position": {
+          "left": 1017.6,
+          "top": 304.32,
+          "width": 388.8,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo",
+          "color": "#DCD7E5",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/r6pcv6lw",
+        "name": "Rounded Rectangle 12",
+        "kind": "shape",
+        "position": {
+          "left": 72,
+          "top": 436.8,
+          "width": 1358.4,
+          "height": 235.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/0bit8b2d",
+        "name": "TextBox 13",
+        "kind": "textbox",
+        "text": "ADULTOS",
+        "position": {
+          "left": 110.4,
+          "top": 475.2,
+          "width": 211.2,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/1cru1g3y",
+        "name": "TextBox 14",
+        "kind": "textbox",
+        "text": "785 hombres\n158 mujeres",
+        "position": {
+          "left": 110.4,
+          "top": 523.2,
+          "width": 307.2,
+          "height": 110.4
+        },
+        "style": {
+          "fontSize": 26.67,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/e9gb61k7",
+        "name": "TextBox 15",
+        "kind": "textbox",
+        "text": "JÓVENES",
+        "position": {
+          "left": 542.4,
+          "top": 475.2,
+          "width": 211.2,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/fapcz6ls",
+        "name": "TextBox 16",
+        "kind": "textbox",
+        "text": "428 hombres\n117 mujeres",
+        "position": {
+          "left": 542.4,
+          "top": 523.2,
+          "width": 307.2,
+          "height": 110.4
+        },
+        "style": {
+          "fontSize": 26.67,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ozitcv29",
+        "name": "TextBox 17",
+        "kind": "textbox",
+        "text": "MAYOR VACÍO",
+        "position": {
+          "left": 974.4,
+          "top": 475.2,
+          "width": 268.8,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/p0ru503u",
+        "name": "TextBox 18",
+        "kind": "textbox",
+        "text": "Motivo registrado:\n53% sin información",
+        "position": {
+          "left": 974.4,
+          "top": 523.2,
+          "width": 355.2,
+          "height": 110.4
+        },
+        "style": {
+          "fontSize": 26.67,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/xwnupgvy",
+        "name": "Rectangle 19",
+        "kind": "shape",
+        "position": {
+          "left": 0,
+          "top": 837.12,
+          "width": 1536,
+          "height": 26.88
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/wvetgbud",
+        "name": "TextBox 20",
+        "kind": "textbox",
+        "text": "Fuente: Minsalud/INMLCF · datos preliminares, ene–sep 2025",
+        "position": {
+          "left": 52.8,
+          "top": 840.96,
+          "width": 1363.2,
+          "height": 15.36
+        },
+        "style": {
+          "fontSize": 10.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/bu5cnqd8",
+        "name": "TextBox 21",
+        "kind": "textbox",
+        "text": "10",
+        "position": {
+          "left": 1454.4,
+          "top": 837.12,
+          "width": 33.6,
+          "height": 19.2
+        },
+        "style": {
+          "fontSize": 12,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "right"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sl/jetc3ut0",
+    "index": 10,
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Slide 6 master"
+    },
+    "elements": [
+      {
+        "id": "sh/xcryxg7y",
+        "name": "TextBox 1",
+        "kind": "textbox",
+        "text": "Prevenir: actuar antes, durante y después",
+        "position": {
+          "left": 72,
+          "top": 36.48,
+          "width": 1392,
+          "height": 63.36
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/wbih4b6d",
+        "name": "TextBox 2",
+        "kind": "textbox",
+        "text": "Una respuesta integrada requiere clínica, territorio y seguimiento.",
+        "position": {
+          "left": 74.88,
+          "top": 103.68,
+          "width": 1344,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/n69grmpw",
+        "name": "Rounded Rectangle 3",
+        "kind": "shape",
+        "position": {
+          "left": 72,
+          "top": 196.8,
+          "width": 254.4,
+          "height": 475.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/250zy18b",
+        "name": "TextBox 4",
+        "kind": "textbox",
+        "text": "1",
+        "position": {
+          "left": 86.4,
+          "top": 216,
+          "width": 48,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/98rytw72",
+        "name": "TextBox 5",
+        "kind": "textbox",
+        "text": "ANTES",
+        "position": {
+          "left": 86.4,
+          "top": 273.6,
+          "width": 216,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/o7ih0r6h",
+        "name": "TextBox 6",
+        "kind": "textbox",
+        "text": "Fortalecer redes\nReducir aislamiento",
+        "position": {
+          "left": 86.4,
+          "top": 369.6,
+          "width": 216,
+          "height": 206.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/72t03qp0",
+        "name": "Rounded Rectangle 7",
+        "kind": "shape",
+        "position": {
+          "left": 364.8,
+          "top": 196.8,
+          "width": 254.4,
+          "height": 475.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/61kzalof",
+        "name": "TextBox 8",
+        "kind": "textbox",
+        "text": "2",
+        "position": {
+          "left": 379.2,
+          "top": 216,
+          "width": 48,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ofqtgnyt",
+        "name": "TextBox 9",
+        "kind": "textbox",
+        "text": "EN CRISIS",
+        "position": {
+          "left": 379.2,
+          "top": 273.6,
+          "width": 216,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/9gza9sze",
+        "name": "TextBox 10",
+        "kind": "textbox",
+        "text": "Valoración prioritaria\nAcompañamiento inmediato",
+        "position": {
+          "left": 379.2,
+          "top": 369.6,
+          "width": 216,
+          "height": 206.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/mdobedg3",
+        "name": "Rounded Rectangle 11",
+        "kind": "shape",
+        "position": {
+          "left": 657.6,
+          "top": 196.8,
+          "width": 254.4,
+          "height": 475.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/nehs7iho",
+        "name": "TextBox 12",
+        "kind": "textbox",
+        "text": "3",
+        "position": {
+          "left": 672,
+          "top": 216,
+          "width": 48,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/0b6tc3yx",
+        "name": "TextBox 13",
+        "kind": "textbox",
+        "text": "DESPUÉS",
+        "position": {
+          "left": 672,
+          "top": 273.6,
+          "width": 216,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/1cfa58zi",
+        "name": "TextBox 14",
+        "kind": "textbox",
+        "text": "Seguimiento a 48 h,\n1 semana, 1 mes y 3 meses",
+        "position": {
+          "left": 672,
+          "top": 369.6,
+          "width": 216,
+          "height": 206.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/epobatgr",
+        "name": "Rounded Rectangle 15",
+        "kind": "shape",
+        "position": {
+          "left": 950.4,
+          "top": 196.8,
+          "width": 254.4,
+          "height": 475.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/zaxs3yhc",
+        "name": "TextBox 16",
+        "kind": "textbox",
+        "text": "4",
+        "position": {
+          "left": 964.8,
+          "top": 216,
+          "width": 48,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/cn6t83y1",
+        "name": "TextBox 17",
+        "kind": "textbox",
+        "text": "EN EL TERRITORIO",
+        "position": {
+          "left": 964.8,
+          "top": 273.6,
+          "width": 216,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/dofa18z6",
+        "name": "TextBox 18",
+        "kind": "textbox",
+        "text": "Atención primaria\nTeleorientación",
+        "position": {
+          "left": 964.8,
+          "top": 369.6,
+          "width": 216,
+          "height": 206.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/tsnip0ny",
+        "name": "Rounded Rectangle 19",
+        "kind": "shape",
+        "position": {
+          "left": 1243.2,
+          "top": 196.8,
+          "width": 254.4,
+          "height": 475.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/87ehgv6d",
+        "name": "TextBox 20",
+        "kind": "textbox",
+        "text": "5",
+        "position": {
+          "left": 1257.6,
+          "top": 216,
+          "width": 48,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/7650nq5s",
+        "name": "TextBox 21",
+        "kind": "textbox",
+        "text": "EN LA POLÍTICA",
+        "position": {
+          "left": 1257.6,
+          "top": 273.6,
+          "width": 216,
+          "height": 62.4
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/65wzelo7",
+        "name": "TextBox 22",
+        "kind": "textbox",
+        "text": "Datos mejores\nEvaluación de resultados",
+        "position": {
+          "left": 1257.6,
+          "top": 369.6,
+          "width": 216,
+          "height": 206.4
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/l43ilgn2",
+        "name": "TextBox 23",
+        "kind": "textbox",
+        "text": "Código Dorado · atención prioritaria · tamizaje · registro · seguimiento nominal",
+        "position": {
+          "left": 72,
+          "top": 702.72,
+          "width": 1363.2,
+          "height": 43.2
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/k3uhcb6h",
+        "name": "Rectangle 24",
+        "kind": "shape",
+        "position": {
+          "left": 0,
+          "top": 837.12,
+          "width": 1536,
+          "height": 26.88
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/j2lgjq5w",
+        "name": "TextBox 25",
+        "kind": "textbox",
+        "text": "Fuente: Minsalud · Código Dorado y estrategia nacional",
+        "position": {
+          "left": 52.8,
+          "top": 840.96,
+          "width": 1363.2,
+          "height": 15.36
+        },
+        "style": {
+          "fontSize": 10.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/y1czalob",
+        "name": "TextBox 26",
+        "kind": "textbox",
+        "text": "11",
+        "position": {
+          "left": 1454.4,
+          "top": 837.12,
+          "width": 33.6,
+          "height": 19.2
+        },
+        "style": {
+          "fontSize": 12,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "right"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sl/8f2psfyx",
+    "index": 11,
+    "layout": {
+      "id": "ly/ux4ruhcv",
+      "name": "DEFAULT"
+    },
+    "elements": [
+      {
+        "id": "sh/fit436ho",
+        "name": "Advice title",
+        "kind": "textbox",
+        "text": "¿Cómo apoyar a alguien que puede estar en riesgo?",
+        "position": {
+          "left": 72,
+          "top": 36.48,
+          "width": 1392,
+          "height": 63.36
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/1gbm9s3a",
+        "name": "Advice subtitle",
+        "kind": "textbox",
+        "text": "Escucha, pregunta con respeto y acompaña a buscar ayuda.",
+        "position": {
+          "left": 74.88,
+          "top": 103.68,
+          "width": 1344,
+          "height": 36.48
+        },
+        "style": {
+          "fontSize": 18.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/0f2lgnmp",
+        "name": "Advice card 1",
+        "kind": "shape",
+        "position": {
+          "left": 72,
+          "top": 188,
+          "width": 684,
+          "height": 228
+        }
+      },
+      {
+        "id": "sh/ra943il8",
+        "name": "Advice number 1",
+        "kind": "textbox",
+        "text": "1",
+        "position": {
+          "left": 100,
+          "top": 210,
+          "width": 42,
+          "height": 36
+        },
+        "style": {
+          "fontSize": 29.33,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/q903ad4n",
+        "name": "Advice heading 1",
+        "kind": "textbox",
+        "text": "Escucha sin juzgar",
+        "position": {
+          "left": 152,
+          "top": 212,
+          "width": 572,
+          "height": 38
+        },
+        "style": {
+          "fontSize": 26.67,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/dcbm583y",
+        "name": "Advice copy 1",
+        "kind": "textbox",
+        "text": "Mantén la calma. Deja que hable y valida lo que siente, sin minimizarlo ni compararlo.",
+        "position": {
+          "left": 104,
+          "top": 276,
+          "width": 620,
+          "height": 116
+        },
+        "style": {
+          "fontSize": 22.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/sb2lcnmd",
+        "name": "Advice card 2",
+        "kind": "shape",
+        "position": {
+          "left": 780,
+          "top": 188,
+          "width": 684,
+          "height": 228
+        }
+      },
+      {
+        "id": "sh/b6d4f2lc",
+        "name": "Advice number 2",
+        "kind": "textbox",
+        "text": "2",
+        "position": {
+          "left": 808,
+          "top": 210,
+          "width": 42,
+          "height": 36
+        },
+        "style": {
+          "fontSize": 29.33,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/a543mx4r",
+        "name": "Advice heading 2",
+        "kind": "textbox",
+        "text": "Pregunta directamente",
+        "position": {
+          "left": 860,
+          "top": 212,
+          "width": 572,
+          "height": 38
+        },
+        "style": {
+          "fontSize": 26.67,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/wvupgz6t",
+        "name": "Advice copy 2",
+        "kind": "textbox",
+        "text": "Con respeto, pregunta: “¿Has pensado en hacerte daño o en quitarte la vida?”",
+        "position": {
+          "left": 812,
+          "top": 276,
+          "width": 620,
+          "height": 116
+        },
+        "style": {
+          "fontSize": 22.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/xw3q94ne",
+        "name": "Advice card 3",
+        "kind": "shape",
+        "position": {
+          "left": 72,
+          "top": 436,
+          "width": 684,
+          "height": 228
+        }
+      },
+      {
+        "id": "sh/atc7epon",
+        "name": "Advice number 3",
+        "kind": "textbox",
+        "text": "3",
+        "position": {
+          "left": 100,
+          "top": 458,
+          "width": 42,
+          "height": 36
+        },
+        "style": {
+          "fontSize": 29.33,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/bulo7u58",
+        "name": "Advice heading 3",
+        "kind": "textbox",
+        "text": "Acompaña a buscar ayuda",
+        "position": {
+          "left": 152,
+          "top": 460,
+          "width": 572,
+          "height": 38
+        },
+        "style": {
+          "fontSize": 26.67,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/orapcf6h",
+        "name": "Advice copy 3",
+        "kind": "textbox",
+        "text": "Conéctala con un profesional o acompáñala a llamar a la Línea 106.",
+        "position": {
+          "left": 104,
+          "top": 524,
+          "width": 620,
+          "height": 116
+        },
+        "style": {
+          "fontSize": 22.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/9sj65kn2",
+        "name": "Advice card 4",
+        "kind": "shape",
+        "position": {
+          "left": 780,
+          "top": 436,
+          "width": 684,
+          "height": 228
+        }
+      },
+      {
+        "id": "sh/mps7a5or",
+        "name": "Advice number 4",
+        "kind": "textbox",
+        "text": "4",
+        "position": {
+          "left": 808,
+          "top": 458,
+          "width": 42,
+          "height": 36
+        },
+        "style": {
+          "fontSize": 29.33,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/nq1o3a5w",
+        "name": "Advice heading 4",
+        "kind": "textbox",
+        "text": "Si hay peligro inmediato",
+        "position": {
+          "left": 860,
+          "top": 460,
+          "width": 572,
+          "height": 38
+        },
+        "style": {
+          "fontSize": 26.67,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/0nap8f6l",
+        "name": "Advice copy 4",
+        "kind": "textbox",
+        "text": "No la dejes sola. Avisa a alguien de confianza y llama al 123. No prometas guardar el secreto.",
+        "position": {
+          "left": 812,
+          "top": 524,
+          "width": 620,
+          "height": 116
+        },
+        "style": {
+          "fontSize": 22.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/1oj61kn6",
+        "name": "Advice footer bar",
+        "kind": "shape",
+        "position": {
+          "left": 0,
+          "top": 837.12,
+          "width": 1536,
+          "height": 26.88
+        }
+      },
+      {
+        "id": "sh/hkbm5wzu",
+        "name": "Advice footer source",
+        "kind": "textbox",
+        "text": "Fuente: Minsalud, recomendaciones de primeros auxilios psicológicos para personas con riesgo suicida (2025).",
+        "position": {
+          "left": 52.8,
+          "top": 840.96,
+          "width": 1363.2,
+          "height": 15.36
+        },
+        "style": {
+          "fontSize": 10.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/gj25cry9",
+        "name": "Advice page number",
+        "kind": "textbox",
+        "text": "12",
+        "position": {
+          "left": 1454.4,
+          "top": 837.12,
+          "width": 33.6,
+          "height": 19.2
+        },
+        "style": {
+          "fontSize": 12,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "right"
+        }
+      }
+    ],
+    "notes": {
+      "text": "Fuente: Ministerio de Salud y Protección Social, Tabla 7, recomendaciones para aplicar primeros auxilios psicológicos a personas con riesgo suicida, pp. 31–32 (2025): https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/orientaciones-tecnicas-fortalecimiento-pap-herramienta-salud-mental.pdf#page=32. Línea 106, apoyo en salud mental: https://minsalud.gov.co/salud/publica/salud-mental/Paginas/linea-106.aspx. Línea 123, emergencias: https://www1.funcionpublica.gov.co/preguntas-frecuentes/-/asset_publisher/sqxafjubsrEu/content/linea-unica-de-emergencias-nacional-123/28585938."
+    }
+  },
+  {
+    "id": "sl/hgzapcr6",
+    "index": 12,
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Slide 6 master"
+    },
+    "elements": [
+      {
+        "id": "sh/q50nydsj",
+        "name": "TextBox 1",
+        "kind": "textbox",
+        "text": "Conclusión",
+        "position": {
+          "left": 81.6,
+          "top": 69.12,
+          "width": 307.2,
+          "height": 43.2
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/bq9orito",
+        "name": "TextBox 2",
+        "kind": "textbox",
+        "text": "Es prevenible.\nRequiere intervenir en varios niveles.",
+        "position": {
+          "left": 81.6,
+          "top": 129.6,
+          "width": 883.2,
+          "height": 158.4
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/o3i5w3ad",
+        "name": "Rounded Rectangle 3",
+        "kind": "shape",
+        "position": {
+          "left": 81.6,
+          "top": 321.6,
+          "width": 868.8,
+          "height": 350.4
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/p4r6p8by",
+        "name": "TextBox 4",
+        "kind": "textbox",
+        "text": "1  Mejorar el dato",
+        "position": {
+          "left": 120,
+          "top": 362.88,
+          "width": 748.8,
+          "height": 52.8
+        },
+        "style": {
+          "fontSize": 25.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/21gnuts7",
+        "name": "TextBox 5",
+        "kind": "textbox",
+        "text": "2  Cerrar brechas clínicas y territoriales",
+        "position": {
+          "left": 120,
+          "top": 436.8,
+          "width": 748.8,
+          "height": 52.8
+        },
+        "style": {
+          "fontSize": 25.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/32ponyts",
+        "name": "TextBox 6",
+        "kind": "textbox",
+        "text": "3  Evaluar políticas y seguimiento",
+        "position": {
+          "left": 120,
+          "top": 510.72,
+          "width": 748.8,
+          "height": 52.8
+        },
+        "style": {
+          "fontSize": 25.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/gzy5s3a1",
+        "name": "TextBox 7",
+        "kind": "textbox",
+        "text": "Si tú o alguien cercano está en crisis:",
+        "position": {
+          "left": 993.6,
+          "top": 201.6,
+          "width": 465.6,
+          "height": 52.8
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Montserrat",
+          "color": "#C3A7EE",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/1076lobm",
+        "name": "TextBox 8",
+        "kind": "textbox",
+        "text": "106",
+        "position": {
+          "left": 993.6,
+          "top": 292.8,
+          "width": 465.6,
+          "height": 100.8
+        },
+        "style": {
+          "fontSize": 69.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/hcfy9k3u",
+        "name": "TextBox 9",
+        "kind": "textbox",
+        "text": "Apoyo en salud mental · gratis · 24/7",
+        "position": {
+          "left": 993.6,
+          "top": 398.4,
+          "width": 465.6,
+          "height": 43.2
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/gb6x0zm9",
+        "name": "TextBox 10",
+        "kind": "textbox",
+        "text": "123",
+        "position": {
+          "left": 993.6,
+          "top": 484.8,
+          "width": 465.6,
+          "height": 100.8
+        },
+        "style": {
+          "fontSize": 69.33,
+          "typeface": "Montserrat",
+          "color": "#FFFFFF",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/vaxg7ulo",
+        "name": "TextBox 11",
+        "kind": "textbox",
+        "text": "Emergencias",
+        "position": {
+          "left": 993.6,
+          "top": 590.4,
+          "width": 465.6,
+          "height": 43.2
+        },
+        "style": {
+          "fontSize": 21.33,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/u9ofyp43",
+        "name": "Rectangle 12",
+        "kind": "shape",
+        "position": {
+          "left": 0,
+          "top": 837.12,
+          "width": 1536,
+          "height": 26.88
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#FFFFFF",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/t8fy5k3i",
+        "name": "TextBox 13",
+        "kind": "textbox",
+        "text": "Fuentes: informe documental y fuentes oficiales citadas",
+        "position": {
+          "left": 52.8,
+          "top": 840.96,
+          "width": 1363.2,
+          "height": 15.36
+        },
+        "style": {
+          "fontSize": 10.67,
+          "typeface": "Heebo Light",
+          "color": "#DCD7E5",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/876xwfmx",
+        "name": "TextBox 14",
+        "kind": "textbox",
+        "text": "13",
+        "position": {
+          "left": 1454.4,
+          "top": 837.12,
+          "width": 33.6,
+          "height": 19.2
+        },
+        "style": {
+          "fontSize": 12,
+          "typeface": "Montserrat",
+          "color": "#F2F0F4",
+          "bold": true,
+          "alignment": "right"
+        }
+      }
+    ],
+    "notes": {
+      "text": "\nLa Línea 106 ofrece orientación gratuita en salud mental las 24 horas, 7 días a la semana: Ministerio de Salud y Protección Social, https://minsalud.gov.co/salud/publica/salud-mental/Paginas/linea-106.aspx. Emergencias 123: Función Pública, https://www1.funcionpublica.gov.co/preguntas-frecuentes/-/asset_publisher/sqxafjubsrEu/content/linea-unica-de-emergencias-nacional-123/28585938."
+    }
+  }
+]

@@ -1,0 +1,214 @@
+{
+  "schemaVersion": "presentation-finalization.v1",
+  "finalSha256": "faec9c42378b8547538a5d1b08d031bfd5383dd87ffb2b2ac323213feb10ddf9",
+  "byteCount": 8840886,
+  "packageIntegrity": {
+    "chart_count": 0,
+    "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
+    "finding_count": 0,
+    "findings": [],
+    "notes_parts_skipped": 13,
+    "relationship_part_count": 39,
+    "slide_count": 13,
+    "status": "pass",
+    "exitCode": 0,
+    "findingCount": 0,
+    "warnings": []
+  },
+  "presentationLayout": {
+    "finding_count": 0,
+    "findings": [],
+    "font_policy": {
+      "chart_workbook_text_uses": {},
+      "checked_text_script_count": 251,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "Heebo",
+        "Heebo Light",
+        "Montserrat"
+      ],
+      "observed_font_use_counts": {
+        "Heebo": 32,
+        "Heebo Light": 74,
+        "Montserrat": 145
+      },
+      "passed": true,
+      "performed": true,
+      "primary_font_families": [
+        "Heebo",
+        "Heebo Light",
+        "Montserrat"
+      ],
+      "size_grid": {
+        "increment_pt": 0.5,
+        "nonconforming_uses": 0,
+        "passed": true,
+        "preserved_source_uses": 0
+      }
+    },
+    "semantic_headings_checked_by_slide": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 2,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 2,
+      "11": 0,
+      "12": 0,
+      "13": 0
+    },
+    "slide_count": 13,
+    "slide_size_in": [
+      16,
+      9
+    ],
+    "speaker_notes_slides_checked": 13,
+    "subtitle_rules": {
+      "checked_slides": 13,
+      "matched_rules": [],
+      "passed": true,
+      "performed": true,
+      "template_sha256": null
+    },
+    "warning_count": 0,
+    "warnings": [],
+    "exitCode": 0,
+    "findingCount": 0,
+    "fontPolicy": {
+      "chart_workbook_text_uses": {},
+      "checked_text_script_count": 251,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "Heebo",
+        "Heebo Light",
+        "Montserrat"
+      ],
+      "observed_font_use_counts": {
+        "Heebo": 32,
+        "Heebo Light": 74,
+        "Montserrat": 145
+      },
+      "passed": true,
+      "performed": true,
+      "primary_font_families": [
+        "Heebo",
+        "Heebo Light",
+        "Montserrat"
+      ],
+      "size_grid": {
+        "increment_pt": 0.5,
+        "nonconforming_uses": 0,
+        "passed": true,
+        "preserved_source_uses": 0
+      }
+    }
+  },
+  "fontSelection": {
+    "basis": "reference",
+    "approvedFamilies": [
+      "Montserrat",
+      "Heebo",
+      "Heebo Light"
+    ],
+    "scriptFonts": {},
+    "userRequestQuoteSha256": null,
+    "referenceSha256": "33b0de6e73eb0d08d143f18398b80cd91c6990bc600f6b99462c262d5d0a841e",
+    "referenceFontsVerifiedInEncodedText": true,
+    "chart_workbook_text_uses": {},
+    "checked_text_script_count": 251,
+    "native_font_rendering_verified": false,
+    "observed_font_families": [
+      "Heebo",
+      "Heebo Light",
+      "Montserrat"
+    ],
+    "observed_font_use_counts": {
+      "Heebo": 32,
+      "Heebo Light": 74,
+      "Montserrat": 145
+    },
+    "passed": true,
+    "performed": true,
+    "primary_font_families": [
+      "Heebo",
+      "Heebo Light",
+      "Montserrat"
+    ],
+    "size_grid": {
+      "increment_pt": 0.5,
+      "nonconforming_uses": 0,
+      "passed": true,
+      "preserved_source_uses": 0
+    }
+  },
+  "firstPartyImport": {
+    "performed": true,
+    "passed": true,
+    "slideCount": 13,
+    "sha256": "faec9c42378b8547538a5d1b08d031bfd5383dd87ffb2b2ac323213feb10ddf9",
+    "runtimeNodeModules": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1130-1169-0_26.1130.1169.0_x64__3k8sg7r9htsxt\\dependencies\\node\\node_modules",
+    "nodeExecutable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1130-1169-0_26.1130.1169.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe"
+  },
+  "nativeTableArithmetic": {
+    "performed": true,
+    "checked_column_count": 0,
+    "checks": [],
+    "claim_boundary": "Displayed-value arithmetic with rounding tolerance; not source-data verification.",
+    "eligible_table_count": 0,
+    "finding_count": 0,
+    "findings": [],
+    "native_table_count": 0,
+    "passed": true,
+    "schema_version": "presentation-native-table-arithmetic.v1",
+    "skipped_tables": [],
+    "slide_count": 13,
+    "warning_count": 0,
+    "warnings": []
+  },
+  "nativeChartTitles": {
+    "performed": true,
+    "checks": [],
+    "finding_count": 0,
+    "findings": [],
+    "native_chart_count": 0,
+    "native_powerpoint_verified": false,
+    "passed": true,
+    "presentation_sha256": "faec9c42378b8547538a5d1b08d031bfd5383dd87ffb2b2ac323213feb10ddf9",
+    "review_items": [],
+    "schema_version": "presentation-native-chart-titles.v1",
+    "slide_count": 13,
+    "source_text_emitted": false,
+    "unresolved_linked_title_count": 0
+  },
+  "sourceDerivedPolicyFlags": [
+    "--expected-slide-size-emu",
+    "14630400,8229600",
+    "--cover-role",
+    "preserve",
+    "--validate-bullet-geometry",
+    "--cover-exhibit-source",
+    "C:\\Users\\Local Account\\Desktop\\Cascasio\\ENTREGA_FINAL\\02_Presentaciones\\Conducta_suicida_Colombia_DASH.pptx",
+    "--expected-slide-count",
+    "13",
+    "--require-semantic-heading-punctuation",
+    "--approved-font-family",
+    "Montserrat",
+    "--approved-font-family",
+    "Heebo",
+    "--approved-font-family",
+    "Heebo Light",
+    "--check-subtitle-rules"
+  ],
+  "nativeChartValidation": {
+    "detectedOwnerSlides": [],
+    "detectedChartCount": 0,
+    "targetApplication": null,
+    "sourceChartOwnersExplicitlyDeclared": false,
+    "validatorRan": false,
+    "passed": true
+  }
+}

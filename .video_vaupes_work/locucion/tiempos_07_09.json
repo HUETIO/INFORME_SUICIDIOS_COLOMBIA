@@ -1,0 +1,166 @@
+{
+  "07": [
+    {
+      "palabra": "En",
+      "desde": 0.0,
+      "hasta": 0.16
+    },
+    {
+      "palabra": "las",
+      "desde": 0.16,
+      "hasta": 0.28
+    },
+    {
+      "palabra": "ramas,",
+      "desde": 0.28,
+      "hasta": 0.86
+    },
+    {
+      "palabra": "los",
+      "desde": 0.86,
+      "hasta": 1.32
+    },
+    {
+      "palabra": "perezosos",
+      "desde": 1.32,
+      "hasta": 2.1
+    },
+    {
+      "palabra": "avanzan",
+      "desde": 2.1,
+      "hasta": 2.66
+    },
+    {
+      "palabra": "despacio",
+      "desde": 2.66,
+      "hasta": 3.2
+    },
+    {
+      "palabra": "y",
+      "desde": 3.2,
+      "hasta": 3.32
+    },
+    {
+      "palabra": "los",
+      "desde": 3.32,
+      "hasta": 3.5
+    },
+    {
+      "palabra": "monos",
+      "desde": 3.5,
+      "hasta": 3.98
+    },
+    {
+      "palabra": "ardillas",
+      "desde": 3.98,
+      "hasta": 4.42
+    },
+    {
+      "palabra": "saltan",
+      "desde": 4.42,
+      "hasta": 4.94
+    },
+    {
+      "palabra": "de",
+      "desde": 4.94,
+      "hasta": 5.02
+    },
+    {
+      "palabra": "árbol",
+      "desde": 5.02,
+      "hasta": 5.38
+    },
+    {
+      "palabra": "en",
+      "desde": 5.38,
+      "hasta": 5.54
+    },
+    {
+      "palabra": "árbol.",
+      "desde": 5.54,
+      "hasta": 5.92
+    }
+  ],
+  "09": [
+    {
+      "palabra": "Entre",
+      "desde": 0.0,
+      "hasta": 0.28
+    },
+    {
+      "palabra": "las",
+      "desde": 0.28,
+      "hasta": 0.46
+    },
+    {
+      "palabra": "hojas,",
+      "desde": 0.46,
+      "hasta": 0.98
+    },
+    {
+      "palabra": "las",
+      "desde": 1.06,
+      "hasta": 1.52
+    },
+    {
+      "palabra": "ranas",
+      "desde": 1.52,
+      "hasta": 2.0
+    },
+    {
+      "palabra": "arborícolas",
+      "desde": 2.0,
+      "hasta": 2.76
+    },
+    {
+      "palabra": "y",
+      "desde": 2.76,
+      "hasta": 2.88
+    },
+    {
+      "palabra": "las",
+      "desde": 2.88,
+      "hasta": 3.04
+    },
+    {
+      "palabra": "mariposas",
+      "desde": 3.04,
+      "hasta": 3.74
+    },
+    {
+      "palabra": "azules",
+      "desde": 3.74,
+      "hasta": 4.2
+    },
+    {
+      "palabra": "invitan",
+      "desde": 4.2,
+      "hasta": 4.74
+    },
+    {
+      "palabra": "a",
+      "desde": 4.74,
+      "hasta": 4.88
+    },
+    {
+      "palabra": "mirar",
+      "desde": 4.88,
+      "hasta": 5.2
+    },
+    {
+      "palabra": "más",
+      "desde": 5.2,
+      "hasta": 5.38
+    },
+    {
+      "palabra": "de",
+      "desde": 5.38,
+      "hasta": 5.56
+    },
+    {
+      "palabra": "cerca.",
+      "desde": 5.56,
+      "hasta": 5.88
+    }
+  ]
+}

@@ -1,0 +1,745 @@
+{
+  "schema": "openai.presentation.layout/v5",
+  "unit": "px",
+  "slide": {
+    "id": "sl/jyx0ra1s",
+    "index": 3,
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Slide 6 master"
+    },
+    "masterLayoutId": "ly/atofqts7",
+    "backgroundColor": "rgba(49,19,108,1)",
+    "position": {
+      "left": 0,
+      "top": 0,
+      "width": 1536,
+      "height": 864
+    }
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "ly/07y1cjyt",
+      "name": "Slide 6 master",
+      "parentLayoutId": "ly/atofqts7",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "image",
+          "scope": "layout",
+          "id": "im/9kfihsji",
+          "editable": false,
+          "name": "Image 0",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 1536,
+            "height": 864
+          },
+          "contentType": "image/png",
+          "asset": {
+            "contentType": "image/png",
+            "byteLength": 826072
+          },
+          "fillImage": {
+            "contentType": "image/png",
+            "byteLength": 826072
+          }
+        },
+        {
+          "order": 2,
+          "kind": "shape",
+          "scope": "layout",
+          "id": "sh/j61gjups",
+          "editable": false,
+          "name": "Shape 0",
+          "position": {
+            "left": 0,
+            "top": 0,
+            "width": 1536,
+            "height": 864
+          },
+          "geometry": "rect",
+          "fillColor": "rgba(13,10,44,0.95)"
+        },
+        {
+          "order": 3,
+          "kind": "image",
+          "scope": "layout",
+          "id": "im/bmx0j21o",
+          "editable": false,
+          "name": "Image 1",
+          "position": {
+            "left": 1347.95,
+            "top": 813.6,
+            "width": 180.85,
+            "height": 43.2
+          },
+          "contentType": "image/png",
+          "asset": {
+            "contentType": "image/png",
+            "byteLength": 35712
+          },
+          "fillImage": {
+            "contentType": "image/png",
+            "byteLength": 35712
+          }
+        }
+      ]
+    },
+    {
+      "scope": "master",
+      "id": "ly/atofqts7",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/1cj2d8b6",
+      "editable": true,
+      "name": "TextBox 1",
+      "position": {
+        "left": 72,
+        "top": 36.48,
+        "width": 1392,
+        "height": 63.36
+      },
+      "geometry": "rect",
+      "text": "La mortalidad no muestra una reducción sostenida",
+      "style": {
+        "anchor": 1,
+        "fontSize": 45.33,
+        "typeface": "Montserrat",
+        "color": "#F2F0F4",
+        "bold": true,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "shrinkText",
+        "insets": {
+          "top": 1.92,
+          "right": 2.88,
+          "bottom": 1.92,
+          "left": 2.88
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "La mortalidad no muestra una reducción sostenida",
+          "style": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "La mortalidad no muestra una reducción sostenida",
+              "anchor": 1,
+              "fontSize": 45.33,
+              "typeface": "Montserrat",
+              "color": "#F2F0F4",
+              "bold": true,
+              "alignment": "left",
+              "verticalAlignment": "top",
+              "wrap": "square",
+              "autoFit": "shrinkText",
+              "insets": {
+                "top": 1.92,
+                "right": 2.88,
+                "bottom": 1.92,
+                "left": 2.88
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/0ba143al",
+      "editable": true,
+      "name": "TextBox 2",
+      "position": {
+        "left": 74.88,
+        "top": 103.68,
+        "width": 1344,
+        "height": 36.48
+      },
+      "geometry": "rect",
+      "text": "EVV/SISPRO · tasa por 100.000 habitantes",
+      "style": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "typeface": "Heebo Light",
+        "color": "#DCD7E5",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "shrinkText",
+        "insets": {
+          "top": 1.92,
+          "right": 2.88,
+          "bottom": 1.92,
+          "left": 2.88
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "EVV/SISPRO · tasa por 100.000 habitantes",
+          "style": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "EVV/SISPRO · tasa por 100.000 habitantes",
+              "anchor": 1,
+              "fontSize": 18.67,
+              "typeface": "Heebo Light",
+              "color": "#DCD7E5",
+              "bold": false,
+              "alignment": "left",
+              "verticalAlignment": "top",
+              "wrap": "square",
+              "autoFit": "shrinkText",
+              "insets": {
+                "top": 1.92,
+                "right": 2.88,
+                "bottom": 1.92,
+                "left": 2.88
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "chart",
+      "scope": "slide",
+      "id": "ch/v65knilw",
+      "editable": true,
+      "name": "Chart 3",
+      "position": {
+        "left": 72,
+        "top": 177.6,
+        "width": 979.2,
+        "height": 566.4
+      },
+      "chartType": "line"
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/ql8jytsj",
+      "editable": true,
+      "name": "Rounded Rectangle 4",
+      "position": {
+        "left": 1089.6,
+        "top": 196.8,
+        "width": 369.6,
+        "height": 475.2
+      },
+      "geometry": "roundRect",
+      "fillColor": "#4A2C85",
+      "lineColor": "#4A2C85",
+      "lineWidth": 1.33,
+      "style": {
+        "anchor": 2,
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      }
+    },
+    {
+      "order": 5,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/doj29oba",
+      "editable": true,
+      "name": "TextBox 5",
+      "position": {
+        "left": 1128,
+        "top": 235.2,
+        "width": 292.8,
+        "height": 52.8
+      },
+      "geometry": "rect",
+      "text": "2023",
+      "style": {
+        "anchor": 1,
+        "fontSize": 42.67,
+        "typeface": "Montserrat",
+        "color": "#FFFFFF",
+        "bold": true,
+        "italic": false,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "shrinkText",
+        "insets": {
+          "top": 1.92,
+          "right": 2.88,
+          "bottom": 1.92,
+          "left": 2.88
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "2023",
+          "style": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "2023",
+              "anchor": 1,
+              "fontSize": 42.67,
+              "typeface": "Montserrat",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center",
+              "verticalAlignment": "top",
+              "wrap": "square",
+              "autoFit": "shrinkText",
+              "insets": {
+                "top": 1.92,
+                "right": 2.88,
+                "bottom": 1.92,
+                "left": 2.88
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/sna103ap",
+      "editable": true,
+      "name": "TextBox 6",
+      "position": {
+        "left": 1128,
+        "top": 302.4,
+        "width": 292.8,
+        "height": 72
+      },
+      "geometry": "rect",
+      "text": "5,99",
+      "style": {
+        "anchor": 1,
+        "fontSize": 48,
+        "typeface": "Montserrat",
+        "color": "#C3A7EE",
+        "bold": true,
+        "italic": false,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "shrinkText",
+        "insets": {
+          "top": 1.92,
+          "right": 2.88,
+          "bottom": 1.92,
+          "left": 2.88
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "5,99",
+          "style": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "5,99",
+              "anchor": 1,
+              "fontSize": 48,
+              "typeface": "Montserrat",
+              "color": "#C3A7EE",
+              "bold": true,
+              "alignment": "center",
+              "verticalAlignment": "top",
+              "wrap": "square",
+              "autoFit": "shrinkText",
+              "insets": {
+                "top": 1.92,
+                "right": 2.88,
+                "bottom": 1.92,
+                "left": 2.88
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/3ihk3et8",
+      "editable": true,
+      "name": "TextBox 7",
+      "position": {
+        "left": 1128,
+        "top": 379.2,
+        "width": 292.8,
+        "height": 33.6
+      },
+      "geometry": "rect",
+      "text": "por 100.000",
+      "style": {
+        "anchor": 1,
+        "fontSize": 18.67,
+        "typeface": "Heebo",
+        "color": "#DCD7E5",
+        "bold": false,
+        "italic": false,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "shrinkText",
+        "insets": {
+          "top": 1.92,
+          "right": 2.88,
+          "bottom": 1.92,
+          "left": 2.88
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "por 100.000",
+          "style": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "por 100.000",
+              "anchor": 1,
+              "fontSize": 18.67,
+              "typeface": "Heebo",
+              "color": "#DCD7E5",
+              "bold": false,
+              "alignment": "center",
+              "verticalAlignment": "top",
+              "wrap": "square",
+              "autoFit": "shrinkText",
+              "insets": {
+                "top": 1.92,
+                "right": 2.88,
+                "bottom": 1.92,
+                "left": 2.88
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/ih8ju9sn",
+      "editable": true,
+      "name": "TextBox 8",
+      "position": {
+        "left": 1128,
+        "top": 491.52,
+        "width": 292.8,
+        "height": 100.8
+      },
+      "geometry": "rect",
+      "text": "Pico forense:\n3.195 casos",
+      "style": {
+        "anchor": 1,
+        "fontSize": 26.67,
+        "typeface": "Montserrat",
+        "color": "#FFFFFF",
+        "bold": true,
+        "italic": false,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "shrinkText",
+        "insets": {
+          "top": 1.92,
+          "right": 2.88,
+          "bottom": 1.92,
+          "left": 2.88
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Pico forense:\n3.195 casos",
+          "style": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Pico forense:",
+              "anchor": 1,
+              "fontSize": 26.67,
+              "typeface": "Montserrat",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center",
+              "verticalAlignment": "top",
+              "wrap": "square",
+              "autoFit": "shrinkText",
+              "insets": {
+                "top": 1.92,
+                "right": 2.88,
+                "bottom": 1.92,
+                "left": 2.88
+              }
+            },
+            {
+              "index": 2,
+              "text": "\n",
+              "anchor": 1,
+              "alignment": "center",
+              "verticalAlignment": "top",
+              "wrap": "square",
+              "autoFit": "shrinkText",
+              "insets": {
+                "top": 1.92,
+                "right": 2.88,
+                "bottom": 1.92,
+                "left": 2.88
+              }
+            },
+            {
+              "index": 3,
+              "text": "3.195 casos",
+              "anchor": 1,
+              "fontSize": 26.67,
+              "typeface": "Montserrat",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center",
+              "verticalAlignment": "top",
+              "wrap": "square",
+              "autoFit": "shrinkText",
+              "insets": {
+                "top": 1.92,
+                "right": 2.88,
+                "bottom": 1.92,
+                "left": 2.88
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "id": "sh/kbm987y5",
+      "editable": true,
+      "name": "Rectangle 9",
+      "position": {
+        "left": 0,
+        "top": 837.12,
+        "width": 1536,
+        "height": 26.88
+      },
+      "geometry": "rect",
+      "fillColor": "#4A2C85",
+      "lineColor": "#4A2C85",
+      "lineWidth": 1.33,
+      "style": {
+        "anchor": 2,
+        "fontSize": 24,
+        "typeface": "Calibri",
+        "color": "#FFFFFF",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      }
+    },
+    {
+      "order": 10,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/5cva1cfq",
+      "editable": true,
+      "name": "TextBox 10",
+      "position": {
+        "left": 52.8,
+        "top": 840.96,
+        "width": 1363.2,
+        "height": 15.36
+      },
+      "geometry": "rect",
+      "text": "Fuentes: Minsalud, ASIS (2024); INMLCF (2023)",
+      "style": {
+        "anchor": 1,
+        "fontSize": 10.67,
+        "typeface": "Heebo Light",
+        "color": "#DCD7E5",
+        "bold": false,
+        "italic": false,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "shrinkText",
+        "insets": {
+          "top": 1.92,
+          "right": 2.88,
+          "bottom": 1.92,
+          "left": 2.88
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Fuentes: Minsalud, ASIS (2024); INMLCF (2023)",
+          "style": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Fuentes: Minsalud, ASIS (2024); INMLCF (2023)",
+              "anchor": 1,
+              "fontSize": 10.67,
+              "typeface": "Heebo Light",
+              "color": "#DCD7E5",
+              "bold": false,
+              "alignment": "left",
+              "verticalAlignment": "top",
+              "wrap": "square",
+              "autoFit": "shrinkText",
+              "insets": {
+                "top": 1.92,
+                "right": 2.88,
+                "bottom": 1.92,
+                "left": 2.88
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "textbox",
+      "scope": "slide",
+      "id": "sh/i94r6xgz",
+      "editable": true,
+      "name": "TextBox 11",
+      "position": {
+        "left": 1454.4,
+        "top": 837.12,
+        "width": 33.6,
+        "height": 19.2
+      },
+      "geometry": "rect",
+      "text": "04",
+      "style": {
+        "anchor": 1,
+        "fontSize": 12,
+        "typeface": "Montserrat",
+        "color": "#F2F0F4",
+        "bold": true,
+        "italic": false,
+        "alignment": "right",
+        "verticalAlignment": "top",
+        "wrap": "square",
+        "autoFit": "shrinkText",
+        "insets": {
+          "top": 1.92,
+          "right": 2.88,
+          "bottom": 1.92,
+          "left": 2.88
+        }
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "04",
+          "style": {
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "04",
+              "anchor": 1,
+              "fontSize": 12,
+              "typeface": "Montserrat",
+              "color": "#F2F0F4",
+              "bold": true,
+              "alignment": "right",
+              "verticalAlignment": "top",
+              "wrap": "square",
+              "autoFit": "shrinkText",
+              "insets": {
+                "top": 1.92,
+                "right": 2.88,
+                "bottom": 1.92,
+                "left": 2.88
+              }
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0
+        }
+      ]
+    }
+  ]
+}
